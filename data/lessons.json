@@ -16,5 +16,11 @@
     "title": "TOEIC A - Buổi 6 -Part1",
     "audio": "lessons/toeic-a-buoi-6-part1/audio.mp3",
     "transcript": "lessons/toeic-a-buoi-6-part1/transcript.json"
+  },
+  {
+    "id": "toeic-a-buoi-6-part2",
+    "title": "TOEIC A - Buổi 6 - Part2",
+    "audio": "lessons/toeic-a-buoi-6-part2/audio.mp3",
+    "transcript": "lessons/toeic-a-buoi-6-part2/transcript.json"
   }
 ]
