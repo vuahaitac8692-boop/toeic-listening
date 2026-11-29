@@ -1,0 +1,1244 @@
+[
+  {
+    "id": "1",
+    "time": 0,
+    "en": "Number 7.",
+    "vi": "Số 7"
+  },
+  {
+    "id": "2",
+    "time": 1.8,
+    "en": "Which shoes are on sale this weekend?",
+    "vi": "Những đôi giày nào được bán vào cuối tuần này?"
+  },
+  {
+    "id": "3",
+    "time": 4.66,
+    "en": "A.",
+    "vi": "a ơi"
+  },
+  {
+    "id": "4",
+    "time": 5.7,
+    "en": "That's a good choice.",
+    "vi": "Đó là một lựa chọn tốt."
+  },
+  {
+    "id": "5",
+    "time": 7.62,
+    "en": "B.",
+    "vi": "B ."
+  },
+  {
+    "id": "6",
+    "time": 8.76,
+    "en": "The ones on this table.",
+    "vi": "Những người trên bàn này"
+  },
+  {
+    "id": "7",
+    "time": 10.88,
+    "en": "C.",
+    "vi": "C ."
+  },
+  {
+    "id": "8",
+    "time": 12.12,
+    "en": "I checked her resume.",
+    "vi": "Tôi kiểm tra resume của cô ấy."
+  },
+  {
+    "id": "9",
+    "time": 18.49,
+    "en": "Number 8.",
+    "vi": "Số 8"
+  },
+  {
+    "id": "10",
+    "time": 20.11,
+    "en": "Would you like to pay for the cake now or when it's delivered?",
+    "vi": "Bạn có muốn trả tiền cho chiếc bánh ngay bây giờ hoặc khi nó được giao?"
+  },
+  {
+    "id": "11",
+    "time": 23.79,
+    "en": "A.",
+    "vi": "a ơi"
+  },
+  {
+    "id": "12",
+    "time": 25.33,
+    "en": "Chocolate, please.",
+    "vi": "Chocolate xin vui lòng."
+  },
+  {
+    "id": "13",
+    "time": 26.81,
+    "en": "B.",
+    "vi": "B ."
+  },
+  {
+    "id": "14",
+    "time": 28.11,
+    "en": "Actually, none of them were.",
+    "vi": "Trên thực tế, không ai trong số họ."
+  },
+  {
+    "id": "15",
+    "time": 30.29,
+    "en": "C.",
+    "vi": "C ."
+  },
+  {
+    "id": "16",
+    "time": 31.37,
+    "en": "I'll pay now.",
+    "vi": "Bây giờ tôi sẽ trả."
+  },
+  {
+    "id": "17",
+    "time": 37.55,
+    "en": "Number 9.",
+    "vi": "Số 9"
+  },
+  {
+    "id": "18",
+    "time": 39.29,
+    "en": "Doesn't Thomas usually work the evening shift?",
+    "vi": "Chẳng phải Thomas thường làm việc vào buổi tối sao?"
+  },
+  {
+    "id": "19",
+    "time": 42.43,
+    "en": "A.",
+    "vi": "a ơi"
+  },
+  {
+    "id": "20",
+    "time": 43.18,
+    "en": "It was working fine earlier.",
+    "vi": "Nó đã làm việc tốt trước đó."
+  },
+  {
+    "id": "21",
+    "time": 46,
+    "en": "B.",
+    "vi": "B ."
+  },
+  {
+    "id": "22",
+    "time": 47.4,
+    "en": "Someone from the day shift is out sick today.",
+    "vi": "Một người từ ngày chuyển đổi hôm nay bị ốm."
+  },
+  {
+    "id": "23",
+    "time": 50.76,
+    "en": "C.",
+    "vi": "C ."
+  },
+  {
+    "id": "24",
+    "time": 51.94,
+    "en": "Let's clean the warehouse.",
+    "vi": "Hãy dọn dẹp kho."
+  },
+  {
+    "id": "25",
+    "time": 58.39,
+    "en": "Number 10.",
+    "vi": "Số 10"
+  },
+  {
+    "id": "26",
+    "time": 60.05,
+    "en": "Who came up with the idea for the new commercial?",
+    "vi": "Ai đã đưa ra ý tưởng cho thương mại mới?"
+  },
+  {
+    "id": "27",
+    "time": 63.56,
+    "en": "A.",
+    "vi": "a ơi"
+  },
+  {
+    "id": "28",
+    "time": 64.59,
+    "en": "Just a few.",
+    "vi": "Chỉ một vài"
+  },
+  {
+    "id": "29",
+    "time": 66.33,
+    "en": "B.",
+    "vi": "B ."
+  },
+  {
+    "id": "30",
+    "time": 67.51,
+    "en": "One of our marketing assistants.",
+    "vi": "Một trong những trợ lý marketing của chúng tôi."
+  },
+  {
+    "id": "31",
+    "time": 70.24,
+    "en": "C.",
+    "vi": "C ."
+  },
+  {
+    "id": "32",
+    "time": 71.15,
+    "en": "Probably next month.",
+    "vi": "Có lẽ tháng tới."
+  },
+  {
+    "id": "33",
+    "time": 77.71,
+    "en": "Number 11.",
+    "vi": "Số 11"
+  },
+  {
+    "id": "34",
+    "time": 79.48,
+    "en": "Could we start the orientation meeting a bit later?",
+    "vi": "Chúng ta có thể bắt đầu cuộc họp định hướng một chút sau đó không?"
+  },
+  {
+    "id": "35",
+    "time": 83.33,
+    "en": "A.",
+    "vi": "a ơi"
+  },
+  {
+    "id": "36",
+    "time": 84.45,
+    "en": "Sure.",
+    "vi": "Chắc chắn"
+  },
+  {
+    "id": "37",
+    "time": 85.37,
+    "en": "At what time?",
+    "vi": "Tại thời điểm nào?"
+  },
+  {
+    "id": "38",
+    "time": 86.71,
+    "en": "B.",
+    "vi": "B ."
+  },
+  {
+    "id": "39",
+    "time": 88.03,
+    "en": "About 10 employees.",
+    "vi": "khoảng 10 nhân viên."
+  },
+  {
+    "id": "40",
+    "time": 90.19,
+    "en": "C.",
+    "vi": "C ."
+  },
+  {
+    "id": "41",
+    "time": 91.51,
+    "en": "Thanks.",
+    "vi": "Cảm ơn"
+  },
+  {
+    "id": "42",
+    "time": 92.03,
+    "en": "I learned a lot.",
+    "vi": "Tôi học được rất nhiều."
+  },
+  {
+    "id": "43",
+    "time": 98.12,
+    "en": "Number 12.",
+    "vi": "Số 12"
+  },
+  {
+    "id": "44",
+    "time": 99.86,
+    "en": "When are we getting our paychecks?",
+    "vi": "Khi nào chúng ta nhận được thanh toán của chúng tôi?"
+  },
+  {
+    "id": "45",
+    "time": 102.61,
+    "en": "A.",
+    "vi": "a ơi"
+  },
+  {
+    "id": "46",
+    "time": 103.58,
+    "en": "Because the bank is closed.",
+    "vi": "Bởi vì ngân hàng đóng cửa."
+  },
+  {
+    "id": "47",
+    "time": 105.9,
+    "en": "B.",
+    "vi": "B ."
+  },
+  {
+    "id": "48",
+    "time": 107.64,
+    "en": "B.",
+    "vi": "B ."
+  },
+  {
+    "id": "49",
+    "time": 108.5,
+    "en": "No, did you?",
+    "vi": "Không, ngươi đã làm sao?"
+  },
+  {
+    "id": "50",
+    "time": 109.8,
+    "en": "C.",
+    "vi": "C ."
+  },
+  {
+    "id": "51",
+    "time": 110.96,
+    "en": "This Friday.",
+    "vi": "Thứ Sáu này"
+  },
+  {
+    "id": "52",
+    "time": 116.96,
+    "en": "Number 13.",
+    "vi": "Số 13"
+  },
+  {
+    "id": "53",
+    "time": 119.04,
+    "en": "Did we decide on the large catering order or the small one?",
+    "vi": "Chúng tôi đã quyết định về đơn đặt hàng catering lớn hay đơn đặt hàng nhỏ?"
+  },
+  {
+    "id": "54",
+    "time": 123.84,
+    "en": "A.",
+    "vi": "a ơi"
+  },
+  {
+    "id": "55",
+    "time": 124.74,
+    "en": "This mill is delicious.",
+    "vi": "Mill này rất ngon."
+  },
+  {
+    "id": "56",
+    "time": 127.26,
+    "en": "B.",
+    "vi": "B ."
+  },
+  {
+    "id": "57",
+    "time": 127.72,
+    "en": "In alphabetical order.",
+    "vi": "theo thứ tự bảng chữ cái."
+  },
+  {
+    "id": "58",
+    "time": 130.44,
+    "en": "C.",
+    "vi": "C ."
+  },
+  {
+    "id": "59",
+    "time": 131.36,
+    "en": "We're expecting a big group of people.",
+    "vi": "Chúng tôi đang mong đợi một nhóm người lớn."
+  },
+  {
+    "id": "60",
+    "time": 138.64,
+    "en": "Number 14.",
+    "vi": "Số 14"
+  },
+  {
+    "id": "61",
+    "time": 140.32,
+    "en": "How do I sign up for the 10-kilometer race?",
+    "vi": "Làm thế nào để đăng ký tham gia cuộc đua 10km?"
+  },
+  {
+    "id": "62",
+    "time": 143.7,
+    "en": "A.",
+    "vi": "a ơi"
+  },
+  {
+    "id": "63",
+    "time": 144.96,
+    "en": "Walking or running is okay.",
+    "vi": "Đi bộ hay chạy là ok."
+  },
+  {
+    "id": "64",
+    "time": 146.62,
+    "en": "B.",
+    "vi": "B ."
+  },
+  {
+    "id": "65",
+    "time": 148.38,
+    "en": "You fill out a form online.",
+    "vi": "Bạn điền vào một hình thức trực tuyến."
+  },
+  {
+    "id": "66",
+    "time": 150.9,
+    "en": "C.",
+    "vi": "C ."
+  },
+  {
+    "id": "67",
+    "time": 152.24,
+    "en": "Through the park.",
+    "vi": "qua công viên."
+  },
+  {
+    "id": "68",
+    "time": 158.05,
+    "en": "Number 15.",
+    "vi": "Số 15"
+  },
+  {
+    "id": "69",
+    "time": 159.93,
+    "en": "Didn't I submit my references online?",
+    "vi": "Tôi đã không gửi các tài liệu tham khảo của tôi trực tuyến?"
+  },
+  {
+    "id": "70",
+    "time": 163.27,
+    "en": "A.",
+    "vi": "a ơi"
+  },
+  {
+    "id": "71",
+    "time": 164.29,
+    "en": "The website was very interesting.",
+    "vi": "Website rất thú vị."
+  },
+  {
+    "id": "72",
+    "time": 166.99,
+    "en": "B.",
+    "vi": "B ."
+  },
+  {
+    "id": "73",
+    "time": 167.97,
+    "en": "You did last week.",
+    "vi": "Bạn đã làm tuần trước."
+  },
+  {
+    "id": "74",
+    "time": 170.11,
+    "en": "C.",
+    "vi": "C ."
+  },
+  {
+    "id": "75",
+    "time": 171.23,
+    "en": "More than $500.",
+    "vi": "Hơn 500 USD."
+  },
+  {
+    "id": "76",
+    "time": 177.86,
+    "en": "Number 16.",
+    "vi": "Số 16"
+  },
+  {
+    "id": "77",
+    "time": 180.2,
+    "en": "What will the keynote speaker talk about at the conference?",
+    "vi": "Người phát biểu chủ chốt sẽ nói về điều gì tại hội nghị?"
+  },
+  {
+    "id": "78",
+    "time": 183.88,
+    "en": "A.",
+    "vi": "a ơi"
+  },
+  {
+    "id": "79",
+    "time": 185,
+    "en": "That information is in the event program.",
+    "vi": "Thông tin này có trong chương trình sự kiện."
+  },
+  {
+    "id": "80",
+    "time": 187.98,
+    "en": "B.",
+    "vi": "B ."
+  },
+  {
+    "id": "81",
+    "time": 189.22,
+    "en": "Could you turn the volume down?",
+    "vi": "Bạn có thể giảm âm lượng không?"
+  },
+  {
+    "id": "82",
+    "time": 191.52,
+    "en": "C.",
+    "vi": "C ."
+  },
+  {
+    "id": "83",
+    "time": 192.7,
+    "en": "About two weeks ago, I think.",
+    "vi": "Khoảng hai tuần trước, tôi nghĩ."
+  },
+  {
+    "id": "84",
+    "time": 199.69,
+    "en": "Number 17.",
+    "vi": "Số 17"
+  },
+  {
+    "id": "85",
+    "time": 201.61,
+    "en": "Where is the closest pharmacy?",
+    "vi": "Nhà thuốc gần nhất ở đâu?"
+  },
+  {
+    "id": "86",
+    "time": 204.19,
+    "en": "A.",
+    "vi": "a ơi"
+  },
+  {
+    "id": "87",
+    "time": 205.39,
+    "en": "Her brother is a farmer.",
+    "vi": "Anh trai cô là nông dân."
+  },
+  {
+    "id": "88",
+    "time": 207.45,
+    "en": "B.",
+    "vi": "B ."
+  },
+  {
+    "id": "89",
+    "time": 208.59,
+    "en": "On the weekend.",
+    "vi": "Cuối tuần"
+  },
+  {
+    "id": "90",
+    "time": 210.17,
+    "en": "C.",
+    "vi": "C ."
+  },
+  {
+    "id": "91",
+    "time": 211.25,
+    "en": "There's one by the bus station.",
+    "vi": "Có một ở trạm xe buýt."
+  },
+  {
+    "id": "92",
+    "time": 217.98,
+    "en": "Number 18.",
+    "vi": "Số 18"
+  },
+  {
+    "id": "93",
+    "time": 220.18,
+    "en": "Why are your travel expenses so high?",
+    "vi": "Tại sao chi phí du lịch của bạn lại cao đến vậy?"
+  },
+  {
+    "id": "94",
+    "time": 223.24,
+    "en": "A.",
+    "vi": "a ơi"
+  },
+  {
+    "id": "95",
+    "time": 224.24,
+    "en": "They were all sold out.",
+    "vi": "Tất cả đều đã được bán hết."
+  },
+  {
+    "id": "96",
+    "time": 226.32,
+    "en": "B.",
+    "vi": "B ."
+  },
+  {
+    "id": "97",
+    "time": 227.5,
+    "en": "I'll tell her you said hi.",
+    "vi": "Tôi sẽ nói với cô ấy rằng bạn đã nói chào."
+  },
+  {
+    "id": "98",
+    "time": 229.82,
+    "en": "C.",
+    "vi": "C ."
+  },
+  {
+    "id": "99",
+    "time": 231.04,
+    "en": "Maria approved the budget.",
+    "vi": "Maria đã thông qua ngân sách."
+  },
+  {
+    "id": "100",
+    "time": 237.5,
+    "en": "Number 19.",
+    "vi": "Số 19"
+  },
+  {
+    "id": "101",
+    "time": 239.48,
+    "en": "Have you looked at the designs for the book cover?",
+    "vi": "Bạn đã xem các thiết kế cho bìa sách chưa?"
+  },
+  {
+    "id": "102",
+    "time": 242.5,
+    "en": "A.",
+    "vi": "a ơi"
+  },
+  {
+    "id": "103",
+    "time": 243.7,
+    "en": "I've been in meetings all morning.",
+    "vi": "Tôi đã ở trong các cuộc họp suốt buổi sáng."
+  },
+  {
+    "id": "104",
+    "time": 246.2,
+    "en": "B.",
+    "vi": "B ."
+  },
+  {
+    "id": "105",
+    "time": 247.54,
+    "en": "Sure, I'll cover the furniture.",
+    "vi": "Chắc chắn, tôi sẽ bao phủ đồ nội thất."
+  },
+  {
+    "id": "106",
+    "time": 249.82,
+    "en": "C.",
+    "vi": "C ."
+  },
+  {
+    "id": "107",
+    "time": 251.04,
+    "en": "Your appointment's booked.",
+    "vi": "Cuộc hẹn của bạn được đặt."
+  },
+  {
+    "id": "108",
+    "time": 257.53,
+    "en": "Number 20.",
+    "vi": "Số 20"
+  },
+  {
+    "id": "109",
+    "time": 259.31,
+    "en": "When are the new employees starting?",
+    "vi": "Khi nào các nhân viên mới bắt đầu?"
+  },
+  {
+    "id": "110",
+    "time": 262.23,
+    "en": "A.",
+    "vi": "a ơi"
+  },
+  {
+    "id": "111",
+    "time": 263.53,
+    "en": "Three years of experience.",
+    "vi": "3 năm kinh nghiệm"
+  },
+  {
+    "id": "112",
+    "time": 265.89,
+    "en": "B.",
+    "vi": "B ."
+  },
+  {
+    "id": "113",
+    "time": 266.87,
+    "en": "They'll be here tomorrow afternoon.",
+    "vi": "Họ sẽ ở đây vào buổi chiều ngày mai."
+  },
+  {
+    "id": "114",
+    "time": 269.59,
+    "en": "C.",
+    "vi": "C ."
+  },
+  {
+    "id": "115",
+    "time": 270.69,
+    "en": "The same salary as before.",
+    "vi": "Tiền lương như trước."
+  },
+  {
+    "id": "116",
+    "time": 277.57,
+    "en": "Number 21.",
+    "vi": "Số 21"
+  },
+  {
+    "id": "117",
+    "time": 278.53,
+    "en": "Should I go on the morning flight or wait until the afternoon?",
+    "vi": "Tôi có nên đi máy bay vào buổi sáng hoặc chờ đến buổi chiều không?"
+  },
+  {
+    "id": "118",
+    "time": 284.29,
+    "en": "A.",
+    "vi": "a ơi"
+  },
+  {
+    "id": "119",
+    "time": 284.81,
+    "en": "Seven hours.",
+    "vi": "7 giờ"
+  },
+  {
+    "id": "120",
+    "time": 286.85,
+    "en": "B.",
+    "vi": "B ."
+  },
+  {
+    "id": "121",
+    "time": 288.31,
+    "en": "Okay, that should be fine.",
+    "vi": "Được rồi, điều đó nên tốt."
+  },
+  {
+    "id": "122",
+    "time": 290.59,
+    "en": "C.",
+    "vi": "C ."
+  },
+  {
+    "id": "123",
+    "time": 291.85,
+    "en": "Take the morning flight.",
+    "vi": "Đi máy bay buổi sáng."
+  },
+  {
+    "id": "124",
+    "time": 298.06,
+    "en": "Number 22.",
+    "vi": "Số 22"
+  },
+  {
+    "id": "125",
+    "time": 299.32,
+    "en": "I saw a stain on the carpet in room 29.",
+    "vi": "Tôi thấy một vết bẩn trên thảm trong phòng 29."
+  },
+  {
+    "id": "126",
+    "time": 303.86,
+    "en": "A.",
+    "vi": "a ơi"
+  },
+  {
+    "id": "127",
+    "time": 304.98,
+    "en": "An overnight stay.",
+    "vi": "Một đêm nghỉ."
+  },
+  {
+    "id": "128",
+    "time": 307.24,
+    "en": "B.",
+    "vi": "B ."
+  },
+  {
+    "id": "129",
+    "time": 308.62,
+    "en": "Your reservation's confirmed.",
+    "vi": "Đặt phòng của bạn đã được xác nhận."
+  },
+  {
+    "id": "130",
+    "time": 310.9,
+    "en": "C.",
+    "vi": "C ."
+  },
+  {
+    "id": "131",
+    "time": 312.04,
+    "en": "It's time to replace it anyway.",
+    "vi": "Đã đến lúc thay thế nó dù sao đi nữa."
+  },
+  {
+    "id": "132",
+    "time": 319.2,
+    "en": "Number 23.",
+    "vi": "Số 23"
+  },
+  {
+    "id": "133",
+    "time": 320.98,
+    "en": "Why don't we meet at the fitness center around 7.30?",
+    "vi": "Tại sao chúng ta không gặp nhau tại trung tâm thể dục khoảng 7 giờ 30?"
+  },
+  {
+    "id": "134",
+    "time": 324.88,
+    "en": "A.",
+    "vi": "a ơi"
+  },
+  {
+    "id": "135",
+    "time": 325.64,
+    "en": "It's already there.",
+    "vi": "Nó đã ở đó rồi."
+  },
+  {
+    "id": "136",
+    "time": 327.64,
+    "en": "B.",
+    "vi": "B ."
+  },
+  {
+    "id": "137",
+    "time": 328.96,
+    "en": "Sounds good to me.",
+    "vi": "Nghe có vẻ tốt cho tôi."
+  },
+  {
+    "id": "138",
+    "time": 330.78,
+    "en": "C.",
+    "vi": "C ."
+  },
+  {
+    "id": "139",
+    "time": 331.92,
+    "en": "Because it fits you well.",
+    "vi": "Bởi vì nó phù hợp với bạn."
+  },
+  {
+    "id": "140",
+    "time": 338.59,
+    "en": "Number 24.",
+    "vi": "Số 24"
+  },
+  {
+    "id": "141",
+    "time": 340.31,
+    "en": "Could you find me a hammer and some nails?",
+    "vi": "Bạn có thể cho tôi một cái búa và một vài chiếc móng tay không?"
+  },
+  {
+    "id": "142",
+    "time": 343.29,
+    "en": "A.",
+    "vi": "a ơi"
+  },
+  {
+    "id": "143",
+    "time": 344.55,
+    "en": "I'll call maintenance.",
+    "vi": "Tôi sẽ gọi bảo trì."
+  },
+  {
+    "id": "144",
+    "time": 346.61,
+    "en": "B.",
+    "vi": "B ."
+  },
+  {
+    "id": "145",
+    "time": 347.85,
+    "en": "You can send it by email.",
+    "vi": "Bạn có thể gửi qua email."
+  },
+  {
+    "id": "146",
+    "time": 350.21,
+    "en": "C.",
+    "vi": "C ."
+  },
+  {
+    "id": "147",
+    "time": 350.85,
+    "en": "The beauty salon on the corner.",
+    "vi": "Salon sắc đẹp ở góc."
+  },
+  {
+    "id": "148",
+    "time": 358.06,
+    "en": "Number 25.",
+    "vi": "Số 25"
+  },
+  {
+    "id": "149",
+    "time": 360.24,
+    "en": "Who was in the break room last?",
+    "vi": "Ai ở trong phòng nghỉ cuối cùng?"
+  },
+  {
+    "id": "150",
+    "time": 362.92,
+    "en": "A.",
+    "vi": "a ơi"
+  },
+  {
+    "id": "151",
+    "time": 363.92,
+    "en": "I noticed that it was messy too.",
+    "vi": "Tôi nhận thấy đó cũng là messy."
+  },
+  {
+    "id": "152",
+    "time": 366.56,
+    "en": "B.",
+    "vi": "B ."
+  },
+  {
+    "id": "153",
+    "time": 367.82,
+    "en": "Sure, I could use a break.",
+    "vi": "Chắc chắn, tôi có thể sử dụng một break."
+  },
+  {
+    "id": "154",
+    "time": 370.16,
+    "en": "C.",
+    "vi": "C ."
+  },
+  {
+    "id": "155",
+    "time": 371.32,
+    "en": "How did you make this dessert?",
+    "vi": "Làm thế nào để làm món tráng miệng này?"
+  },
+  {
+    "id": "156",
+    "time": 377.65,
+    "en": "Number 26.",
+    "vi": "Số 26"
+  },
+  {
+    "id": "157",
+    "time": 379.91,
+    "en": "There's a sale on electronics tomorrow.",
+    "vi": "Ngày mai có bán hàng điện tử."
+  },
+  {
+    "id": "158",
+    "time": 383.23,
+    "en": "A.",
+    "vi": "a ơi"
+  },
+  {
+    "id": "159",
+    "time": 384.15,
+    "en": "Yes, the electricity bill was really low.",
+    "vi": "Vâng, hóa đơn điện thực sự thấp."
+  },
+  {
+    "id": "160",
+    "time": 387.97,
+    "en": "B.",
+    "vi": "B ."
+  },
+  {
+    "id": "161",
+    "time": 388.37,
+    "en": "The shirt on the sales rack.",
+    "vi": "Áo thun trên kệ bán hàng"
+  },
+  {
+    "id": "162",
+    "time": 391.33,
+    "en": "C.",
+    "vi": "C ."
+  },
+  {
+    "id": "163",
+    "time": 392.43,
+    "en": "I have had this computer for a long time.",
+    "vi": "Tôi có máy tính này từ lâu rồi."
+  },
+  {
+    "id": "164",
+    "time": 400.54,
+    "en": "Number 27.",
+    "vi": "Số 27"
+  },
+  {
+    "id": "165",
+    "time": 402.55,
+    "en": "Why hasn't production started yet?",
+    "vi": "Tại sao sản xuất vẫn chưa bắt đầu?"
+  },
+  {
+    "id": "166",
+    "time": 405.47,
+    "en": "A.",
+    "vi": "a ơi"
+  },
+  {
+    "id": "167",
+    "time": 406.44,
+    "en": "Several eight-hour shifts.",
+    "vi": "Một số thay đổi 8 giờ"
+  },
+  {
+    "id": "168",
+    "time": 409.05,
+    "en": "B.",
+    "vi": "B ."
+  },
+  {
+    "id": "169",
+    "time": 410.06,
+    "en": "A shipment to Toronto.",
+    "vi": "Chuyến bay tới Toronto."
+  },
+  {
+    "id": "170",
+    "time": 412.36,
+    "en": "C.",
+    "vi": "C ."
+  },
+  {
+    "id": "171",
+    "time": 413.62,
+    "en": "Because a machine is broken.",
+    "vi": "Bởi vì một máy bị hỏng."
+  },
+  {
+    "id": "172",
+    "time": 420.24,
+    "en": "Number 28.",
+    "vi": "Số 28"
+  },
+  {
+    "id": "173",
+    "time": 422.12,
+    "en": "How do you want me to display the new products?",
+    "vi": "Làm thế nào bạn muốn tôi hiển thị các sản phẩm mới?"
+  },
+  {
+    "id": "174",
+    "time": 425.52,
+    "en": "A.",
+    "vi": "a ơi"
+  },
+  {
+    "id": "175",
+    "time": 426.4,
+    "en": "We shop there too.",
+    "vi": "Chúng tôi cũng mua sắm ở đó."
+  },
+  {
+    "id": "176",
+    "time": 429.08,
+    "en": "B.",
+    "vi": "B ."
+  },
+  {
+    "id": "177",
+    "time": 430.32,
+    "en": "Please arrange them according to colour.",
+    "vi": "Vui lòng sắp xếp chúng theo màu sắc."
+  },
+  {
+    "id": "178",
+    "time": 432.96,
+    "en": "C.",
+    "vi": "C ."
+  },
+  {
+    "id": "179",
+    "time": 434.38,
+    "en": "Production is going well.",
+    "vi": "Sản xuất đang diễn ra tốt."
+  },
+  {
+    "id": "180",
+    "time": 440.89,
+    "en": "Number 29.",
+    "vi": "Số 29"
+  },
+  {
+    "id": "181",
+    "time": 442.93,
+    "en": "Where's the instruction manual for the video conferencing software?",
+    "vi": "Hướng dẫn sử dụng phần mềm hội nghị video ở đâu?"
+  },
+  {
+    "id": "182",
+    "time": 447.43,
+    "en": "A.",
+    "vi": "a ơi"
+  },
+  {
+    "id": "183",
+    "time": 448.45,
+    "en": "In the file cabinet.",
+    "vi": "Trong file cabinet."
+  },
+  {
+    "id": "184",
+    "time": 450.49,
+    "en": "B.",
+    "vi": "B ."
+  },
+  {
+    "id": "185",
+    "time": 451.13,
+    "en": "On Saturday.",
+    "vi": "Thứ bảy"
+  },
+  {
+    "id": "186",
+    "time": 453.57,
+    "en": "C.",
+    "vi": "C ."
+  },
+  {
+    "id": "187",
+    "time": 454.57,
+    "en": "The marketing conference.",
+    "vi": "Hội nghị Marketing"
+  },
+  {
+    "id": "188",
+    "time": 461.18,
+    "en": "Number 30.",
+    "vi": "Số 30"
+  },
+  {
+    "id": "189",
+    "time": 462.94,
+    "en": "This mirror would look good in the corner, don't you think?",
+    "vi": "Chiếc gương này sẽ trông tốt ở góc, bạn không nghĩ?"
+  },
+  {
+    "id": "190",
+    "time": 466.32,
+    "en": "A.",
+    "vi": "a ơi"
+  },
+  {
+    "id": "191",
+    "time": 467.34,
+    "en": "You're a better decorator than I am.",
+    "vi": "Bạn là một nhà trang trí tốt hơn tôi."
+  },
+  {
+    "id": "192",
+    "time": 470.36,
+    "en": "B.",
+    "vi": "B ."
+  },
+  {
+    "id": "193",
+    "time": 471.3,
+    "en": "I don't think I have any.",
+    "vi": "Tôi không nghĩ mình có bất kỳ"
+  },
+  {
+    "id": "194",
+    "time": 473.88,
+    "en": "C.",
+    "vi": "C ."
+  },
+  {
+    "id": "195",
+    "time": 475,
+    "en": "A brand new vacuum cleaner.",
+    "vi": "Một chiếc máy hút bụi mới"
+  },
+  {
+    "id": "196",
+    "time": 481.77,
+    "en": "Number 31.",
+    "vi": "Số 31"
+  },
+  {
+    "id": "197",
+    "time": 482.97,
+    "en": "You're creating a schedule for the Madrid convention, right?",
+    "vi": "Bạn đang tạo ra một lịch trình cho hội nghị Madrid, phải không?"
+  },
+  {
+    "id": "198",
+    "time": 487.73,
+    "en": "A.",
+    "vi": "a ơi"
+  },
+  {
+    "id": "199",
+    "time": 488.55,
+    "en": "Yes, here's the spreadsheet.",
+    "vi": "Vâng, đây là bảng tính."
+  },
+  {
+    "id": "200",
+    "time": 490.93,
+    "en": "B.",
+    "vi": "B ."
+  },
+  {
+    "id": "201",
+    "time": 492.21,
+    "en": "The beginning of October.",
+    "vi": "Đầu tháng mười."
+  },
+  {
+    "id": "202",
+    "time": 494.13,
+    "en": "C.",
+    "vi": "C ."
+  },
+  {
+    "id": "203",
+    "time": 495.59,
+    "en": "About 12.",
+    "vi": "Khoảng 12"
+  },
+  {
+    "id": "204",
+    "time": 496.49,
+    "en": "C.",
+    "vi": "C ."
+  },
+  {
+    "id": "205",
+    "time": 496.53,
+    "en": "of the technology itself.",
+    "vi": "của chính công nghệ."
+  },
+  {
+    "id": "206",
+    "time": 496.99,
+    "en": "C.",
+    "vi": "C ."
+  },
+  {
+    "id": "207",
+    "time": 498.01,
+    "en": "A telecommonic computer.",
+    "vi": "Máy tính viễn thông"
+  }
+]
