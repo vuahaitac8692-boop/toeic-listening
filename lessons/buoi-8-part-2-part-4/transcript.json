@@ -1,0 +1,1316 @@
+[
+  {
+    "id": "1",
+    "time": 0,
+    "en": "Number 1. Where did you pick up that handbag?",
+    "vi": "Chương 21: Anh lấy cái túi ở đâu ra?"
+  },
+  {
+    "id": "2",
+    "time": 3.72,
+    "en": "A. Yes, it is quite handy.",
+    "vi": "A. Vâng, nó khá tiện dụng."
+  },
+  {
+    "id": "3",
+    "time": 7,
+    "en": "B. That's fine. I will pick you up.",
+    "vi": "B. Không sao đâu, tôi sẽ đưa cô lên."
+  },
+  {
+    "id": "4",
+    "time": 10.74,
+    "en": "C. It was a birthday present.",
+    "vi": "C. Đó là món quà sinh nhật."
+  },
+  {
+    "id": "5",
+    "time": 17.06,
+    "en": "Number 2. Where can I buy some cosmetics?",
+    "vi": "Câu 2: Tôi có thể mua mỹ phẩm ở đâu?"
+  },
+  {
+    "id": "6",
+    "time": 20.84,
+    "en": "A. You look very good.",
+    "vi": "A. Bạn trông rất tốt."
+  },
+  {
+    "id": "7",
+    "time": 23.94,
+    "en": "B. Try the department store.",
+    "vi": "B. Hãy thử cửa hàng."
+  },
+  {
+    "id": "8",
+    "time": 27.18,
+    "en": "C. I don't need it anymore.",
+    "vi": "C. Tôi không cần nó nữa."
+  },
+  {
+    "id": "9",
+    "time": 32.87,
+    "en": "Number 3. Where are the program schedules for the seminar?",
+    "vi": "Chương 3: Chương trình hội thảo ở đâu?"
+  },
+  {
+    "id": "10",
+    "time": 38.17,
+    "en": "A. I plan on being there a bit early.",
+    "vi": "A. Tôi dự định đến đó sớm hơn một chút."
+  },
+  {
+    "id": "11",
+    "time": 41.99,
+    "en": "B. There are still a few programs available.",
+    "vi": "B. Vẫn còn một vài chương trình có sẵn."
+  },
+  {
+    "id": "12",
+    "time": 46.03,
+    "en": "C. On the top shelf over there.",
+    "vi": "C. Trên kệ trên đó."
+  },
+  {
+    "id": "13",
+    "time": 52.64,
+    "en": "Number 4. Where is the report from the budget department?",
+    "vi": "Số 4: Báo cáo từ bộ ngân sách ở đâu?"
+  },
+  {
+    "id": "14",
+    "time": 56.78,
+    "en": "A. It won't be completed until this afternoon.",
+    "vi": "A. Nó sẽ không được hoàn thành cho đến chiều nay."
+  },
+  {
+    "id": "15",
+    "time": 61.1,
+    "en": "B. Bring it to my desk.",
+    "vi": "B. Đưa nó lên bàn làm việc của tôi."
+  },
+  {
+    "id": "16",
+    "time": 63.54,
+    "en": "C. Yes, I've already finished the report.",
+    "vi": "C. Vâng, tôi đã hoàn thành báo cáo."
+  },
+  {
+    "id": "17",
+    "time": 71.2,
+    "en": "Number 5. Where do you keep the extra file folders?",
+    "vi": "Số 5: Bạn lưu trữ các thư mục tệp bổ sung ở đâu?"
+  },
+  {
+    "id": "18",
+    "time": 75.52,
+    "en": "A. They are in the bottom drawer.",
+    "vi": "A. Họ đang ở trong tủ dưới cùng."
+  },
+  {
+    "id": "19",
+    "time": 78.66,
+    "en": "B. Not too many, I hope.",
+    "vi": "B. Không quá nhiều, tôi hy vọng."
+  },
+  {
+    "id": "20",
+    "time": 81.66,
+    "en": "C. It's been folded and put away.",
+    "vi": "C. Nó đã được gấp và bỏ đi."
+  },
+  {
+    "id": "21",
+    "time": 87.8,
+    "en": "Number 1. When will the new programmer begin work?",
+    "vi": "Chương 1: Khi nào lập trình viên mới bắt đầu làm việc?"
+  },
+  {
+    "id": "22",
+    "time": 91.4,
+    "en": "A. Yes, he has worked very hard.",
+    "vi": "A: Vâng, anh ấy đã làm việc rất chăm chỉ."
+  },
+  {
+    "id": "23",
+    "time": 95.78,
+    "en": "B. For the last two weeks.",
+    "vi": "B. Trong hai tuần qua."
+  },
+  {
+    "id": "24",
+    "time": 99.06,
+    "en": "C. On the first of next month.",
+    "vi": "C. Ngày đầu tiên của tháng tiếp theo."
+  },
+  {
+    "id": "25",
+    "time": 105.72,
+    "en": "Number 2.",
+    "vi": "Số 2"
+  },
+  {
+    "id": "26",
+    "time": 107,
+    "en": "When will the storm be over?",
+    "vi": "Bão sẽ chấm dứt khi nào?"
+  },
+  {
+    "id": "27",
+    "time": 109.24,
+    "en": "A. I wish I could tell you.",
+    "vi": "A. Ước gì tôi có thể nói cho bạn biết."
+  },
+  {
+    "id": "28",
+    "time": 112.28,
+    "en": "B. Thunder and lightning.",
+    "vi": "B. Thunder và Lightning."
+  },
+  {
+    "id": "29",
+    "time": 115.2,
+    "en": "C. The discussion is over now.",
+    "vi": "C. Cuộc thảo luận đã kết thúc."
+  },
+  {
+    "id": "30",
+    "time": 122.1,
+    "en": "Number 3.",
+    "vi": "Số 3"
+  },
+  {
+    "id": "31",
+    "time": 123.46,
+    "en": "When did Mark quit his job at the supermarket?",
+    "vi": "Khi nào Mark rời khỏi công việc của mình tại siêu thị?"
+  },
+  {
+    "id": "32",
+    "time": 125.84,
+    "en": "A. To pick up some fruit.",
+    "vi": "A. Chọn một số loại trái cây."
+  },
+  {
+    "id": "33",
+    "time": 129.46,
+    "en": "B. A couple of weeks ago.",
+    "vi": "B. Một vài tuần trước"
+  },
+  {
+    "id": "34",
+    "time": 132.72,
+    "en": "C. He works from 9 to 5.",
+    "vi": "C. Ông làm việc từ 9 đến 5."
+  },
+  {
+    "id": "35",
+    "time": 139.43,
+    "en": "Number 4.",
+    "vi": "Số 4"
+  },
+  {
+    "id": "36",
+    "time": 140.73,
+    "en": "When is this problem going to be discussed?",
+    "vi": "Khi nào vấn đề này sẽ được thảo luận?"
+  },
+  {
+    "id": "37",
+    "time": 143.71,
+    "en": "A. I'm not familiar with it.",
+    "vi": "A. Tôi không quen thuộc với nó."
+  },
+  {
+    "id": "38",
+    "time": 146.91,
+    "en": "B. At the next weekly meeting.",
+    "vi": "B. Tại cuộc họp hàng tuần tiếp theo."
+  },
+  {
+    "id": "39",
+    "time": 150.47,
+    "en": "C. Yes, this is a really serious problem.",
+    "vi": "C. Vâng, đây là một vấn đề thực sự nghiêm trọng."
+  },
+  {
+    "id": "40",
+    "time": 157.89,
+    "en": "Number 5.",
+    "vi": "Số 5"
+  },
+  {
+    "id": "41",
+    "time": 158.81,
+    "en": "When do you expect the boss back from his business trip?",
+    "vi": "Khi nào bạn mong đợi ông chủ trở lại từ chuyến đi kinh doanh của mình?"
+  },
+  {
+    "id": "42",
+    "time": 162.69,
+    "en": "A. At noon today.",
+    "vi": "A. Đến trưa hôm nay."
+  },
+  {
+    "id": "43",
+    "time": 165.41,
+    "en": "B. No, not usually.",
+    "vi": "B. Không, không phải thường"
+  },
+  {
+    "id": "44",
+    "time": 168.83,
+    "en": "C. To an annual seminar.",
+    "vi": "C. Đối với một hội thảo hàng năm."
+  },
+  {
+    "id": "45",
+    "time": 173.3,
+    "en": "Number 1.",
+    "vi": "Số 1"
+  },
+  {
+    "id": "46",
+    "time": 174.62,
+    "en": "How many class members are going on the trip?",
+    "vi": "Có bao nhiêu thành viên trong lớp đi du lịch?"
+  },
+  {
+    "id": "47",
+    "time": 177.84,
+    "en": "A. Roughly 30.",
+    "vi": "A. Khoảng 30"
+  },
+  {
+    "id": "48",
+    "time": 180.9,
+    "en": "B. Yes, they do.",
+    "vi": "B. Vâng, họ làm."
+  },
+  {
+    "id": "49",
+    "time": 183.94,
+    "en": "C. No, not really.",
+    "vi": "C. Không, không thực sự"
+  },
+  {
+    "id": "50",
+    "time": 192.42,
+    "en": "What did you get on Tuesday from the chairman?",
+    "vi": "Thứ ba, ông nhận được gì từ Tổng thống?"
+  },
+  {
+    "id": "51",
+    "time": 196.02,
+    "en": "A. No, it was Wednesday.",
+    "vi": "A: Không, đó là thứ tư."
+  },
+  {
+    "id": "52",
+    "time": 199,
+    "en": "B. He handed me a memo.",
+    "vi": "B. Anh ấy đã gửi cho tôi một bản ghi chú."
+  },
+  {
+    "id": "53",
+    "time": 202.2,
+    "en": "C. I have them.",
+    "vi": "C. Tôi có chúng."
+  },
+  {
+    "id": "54",
+    "time": 209.22,
+    "en": "Number 3.",
+    "vi": "Số 3"
+  },
+  {
+    "id": "55",
+    "time": 210.46,
+    "en": "Who was in charge when the supervisor was away?",
+    "vi": "Ai chịu trách nhiệm khi người giám sát vắng mặt?"
+  },
+  {
+    "id": "56",
+    "time": 213.88,
+    "en": "A. For about three weeks.",
+    "vi": "A. Khoảng 3 tuần."
+  },
+  {
+    "id": "57",
+    "time": 217.1,
+    "en": "B. Her assistant.",
+    "vi": "B. Trợ lý của cô."
+  },
+  {
+    "id": "58",
+    "time": 219.2,
+    "en": "C. I believe it was.",
+    "vi": "C. Tôi tin là có."
+  },
+  {
+    "id": "59",
+    "time": 227.28,
+    "en": "Number 4.",
+    "vi": "Số 4"
+  },
+  {
+    "id": "60",
+    "time": 228.58,
+    "en": "What will this beach be about?",
+    "vi": "Bãi biển này sẽ là gì?"
+  },
+  {
+    "id": "61",
+    "time": 231.04,
+    "en": "A. I have not spoken to her.",
+    "vi": "A. Tôi chưa nói chuyện với cô ấy."
+  },
+  {
+    "id": "62",
+    "time": 234.34,
+    "en": "B. It will take about an hour.",
+    "vi": "B. Nó sẽ mất khoảng một giờ."
+  },
+  {
+    "id": "63",
+    "time": 237.62,
+    "en": "C. Projected earnings for next year.",
+    "vi": "C. Lợi nhuận dự kiến cho năm tới."
+  },
+  {
+    "id": "64",
+    "time": 245.43,
+    "en": "Number 5.",
+    "vi": "Số 5"
+  },
+  {
+    "id": "65",
+    "time": 247.21,
+    "en": "Where can I find Ms. Hodge in accounting?",
+    "vi": "Tôi có thể tìm thấy bà Hodge trong kế toán ở đâu?"
+  },
+  {
+    "id": "66",
+    "time": 250.01,
+    "en": "A. She's the manager.",
+    "vi": "A. Cô ấy là người quản lý."
+  },
+  {
+    "id": "67",
+    "time": 252.21,
+    "en": "B. Turn left and go through the second door.",
+    "vi": "B. Quay sang trái và đi qua cửa thứ hai."
+  },
+  {
+    "id": "68",
+    "time": 256.89,
+    "en": "C. Yes, she's a very hard worker.",
+    "vi": "C. Vâng, cô ấy là một người lao động rất chăm chỉ."
+  },
+  {
+    "id": "69",
+    "time": 264.86,
+    "en": "Number 6.",
+    "vi": "Số 6"
+  },
+  {
+    "id": "70",
+    "time": 266.12,
+    "en": "How will I know if it is Mrs. Fuller?",
+    "vi": "Làm sao tôi biết đó có phải là bà Fuller không?"
+  },
+  {
+    "id": "71",
+    "time": 268.92,
+    "en": "A. Sydney knows the location.",
+    "vi": "A. Sydney biết vị trí."
+  },
+  {
+    "id": "72",
+    "time": 272.32,
+    "en": "B. I believe she did.",
+    "vi": "B. Tôi nghĩ cô ấy đã làm."
+  },
+  {
+    "id": "73",
+    "time": 275.26,
+    "en": "C. She'll have on a blue dress.",
+    "vi": "C. Cô ấy sẽ mặc một chiếc váy màu xanh."
+  },
+  {
+    "id": "74",
+    "time": 282.91,
+    "en": "Number 7.",
+    "vi": "Số 7"
+  },
+  {
+    "id": "75",
+    "time": 284.33,
+    "en": "How come you're going to Brussels on Monday?",
+    "vi": "Làm thế nào để bạn đi đến Brussels vào thứ Hai?"
+  },
+  {
+    "id": "76",
+    "time": 286.83,
+    "en": "A. Have a good time.",
+    "vi": "A. Có một thời gian tốt."
+  },
+  {
+    "id": "77",
+    "time": 289.03,
+    "en": "B. Yes, on Monday morning.",
+    "vi": "B. Vâng, vào sáng thứ Hai."
+  },
+  {
+    "id": "78",
+    "time": 292.95,
+    "en": "C. To meet with some clients.",
+    "vi": "C. Gặp gỡ một số khách hàng."
+  },
+  {
+    "id": "79",
+    "time": 300.54,
+    "en": "Number 8.",
+    "vi": "Số 8"
+  },
+  {
+    "id": "80",
+    "time": 301.68,
+    "en": "Why is that door closed?",
+    "vi": "Tại sao cánh cửa đó lại đóng lại?"
+  },
+  {
+    "id": "81",
+    "time": 303.88,
+    "en": "A. About halfway.",
+    "vi": "A. Khoảng nửa chừng"
+  },
+  {
+    "id": "82",
+    "time": 306.94,
+    "en": "B. The air conditioning is on.",
+    "vi": "B. Hệ thống điều hòa không khí có sẵn."
+  },
+  {
+    "id": "83",
+    "time": 310.04,
+    "en": "C. Use a corkscrew to get it open.",
+    "vi": "C. Sử dụng corkscrew để mở nó."
+  },
+  {
+    "id": "84",
+    "time": 317.86,
+    "en": "Number 9.",
+    "vi": "Số 9"
+  },
+  {
+    "id": "85",
+    "time": 319.22,
+    "en": "How often does the committee meet?",
+    "vi": "Ủy ban họp thường xuyên như thế nào?"
+  },
+  {
+    "id": "86",
+    "time": 321.42,
+    "en": "A. On the fourth floor.",
+    "vi": "A. Ở tầng 4"
+  },
+  {
+    "id": "87",
+    "time": 324.54,
+    "en": "B. Once a month.",
+    "vi": "B. Mỗi tháng một lần."
+  },
+  {
+    "id": "88",
+    "time": 326.7,
+    "en": "C. For one hour.",
+    "vi": "C. Trong một giờ"
+  },
+  {
+    "id": "89",
+    "time": 334.42,
+    "en": "Number 10.",
+    "vi": "Số 10"
+  },
+  {
+    "id": "90",
+    "time": 335.46,
+    "en": "Which of these computers should I use?",
+    "vi": "Tôi nên sử dụng máy tính nào trong số này?"
+  },
+  {
+    "id": "91",
+    "time": 338.5,
+    "en": "A. The one to the far left.",
+    "vi": "A. Một người đến bên trái xa xôi."
+  },
+  {
+    "id": "92",
+    "time": 341.32,
+    "en": "B. Your computer skills are excellent.",
+    "vi": "B. Kỹ năng máy tính của bạn rất tốt."
+  },
+  {
+    "id": "93",
+    "time": 344.98,
+    "en": "C. Yes, we're used to working long hours.",
+    "vi": "C. Có, chúng ta đã quen làm việc nhiều giờ."
+  },
+  {
+    "id": "94",
+    "time": 353.4,
+    "en": "Number 11.",
+    "vi": "Số 11"
+  },
+  {
+    "id": "95",
+    "time": 354.94,
+    "en": "Where is the office agenda?",
+    "vi": "Chương trình nghị sự của văn phòng ở đâu?"
+  },
+  {
+    "id": "96",
+    "time": 356.34,
+    "en": "A. She went upstairs.",
+    "vi": "A. Cô ấy đi lên lầu."
+  },
+  {
+    "id": "97",
+    "time": 359.98,
+    "en": "B. I think Ms. York borrowed it.",
+    "vi": "B. Tôi nghĩ bà York mượn nó."
+  },
+  {
+    "id": "98",
+    "time": 363.42,
+    "en": "C. Sometime this afternoon.",
+    "vi": "C. Đôi khi vào buổi chiều này."
+  },
+  {
+    "id": "99",
+    "time": 371.3,
+    "en": "Number 12.",
+    "vi": "Số 12"
+  },
+  {
+    "id": "100",
+    "time": 372.44,
+    "en": "How are they going to get the shipment to France?",
+    "vi": "Làm thế nào họ sẽ nhận được lô hàng đến Pháp?"
+  },
+  {
+    "id": "101",
+    "time": 375.34,
+    "en": "A. I used to live in France.",
+    "vi": "A. Tôi từng sống ở Pháp."
+  },
+  {
+    "id": "102",
+    "time": 377.84,
+    "en": "B. For about two weeks.",
+    "vi": "B. Khoảng 2 tuần."
+  },
+  {
+    "id": "103",
+    "time": 381.8,
+    "en": "C. By plane.",
+    "vi": "c. bằng máy bay"
+  },
+  {
+    "id": "104",
+    "time": 389.08,
+    "en": "Number 13.",
+    "vi": "Số 13"
+  },
+  {
+    "id": "105",
+    "time": 390.2,
+    "en": "How long will it take to reorganize the financial division?",
+    "vi": "Phải mất bao lâu để tái tổ chức phân chia tài chính?"
+  },
+  {
+    "id": "106",
+    "time": 394.4,
+    "en": "A. A minimum of six months.",
+    "vi": "A. Tối thiểu 6 tháng."
+  },
+  {
+    "id": "107",
+    "time": 396.8,
+    "en": "B. We're hiring a consulting firm to assist.",
+    "vi": "B. Chúng tôi đang thuê một công ty tư vấn để hỗ trợ."
+  },
+  {
+    "id": "108",
+    "time": 401.6,
+    "en": "C. It's being given top priority.",
+    "vi": "C. Nó đang được ưu tiên hàng đầu."
+  },
+  {
+    "id": "109",
+    "time": 409.98,
+    "en": "Number 14.",
+    "vi": "Số 14"
+  },
+  {
+    "id": "110",
+    "time": 411.22,
+    "en": "When will the construction project be complete?",
+    "vi": "Khi nào dự án xây dựng sẽ hoàn thành?"
+  },
+  {
+    "id": "111",
+    "time": 413.7,
+    "en": "A. A. He is a construction worker.",
+    "vi": "A. Anh ta là một công nhân xây dựng."
+  },
+  {
+    "id": "112",
+    "time": 417.66,
+    "en": "B. Not for another month or two.",
+    "vi": "B. Không thêm một tháng hay hai tháng nữa."
+  },
+  {
+    "id": "113",
+    "time": 421.06,
+    "en": "C. You should complete this form first.",
+    "vi": "C. Trước tiên bạn nên điền vào mẫu này."
+  },
+  {
+    "id": "114",
+    "time": 429.4,
+    "en": "Number 15.",
+    "vi": "Số 15"
+  },
+  {
+    "id": "115",
+    "time": 430.72,
+    "en": "What type of work are you looking for?",
+    "vi": "Bạn đang tìm kiếm loại công việc nào?"
+  },
+  {
+    "id": "116",
+    "time": 433.72,
+    "en": "A. Yes, I should type it soon.",
+    "vi": "A. Vâng, tôi nên viết nó sớm."
+  },
+  {
+    "id": "117",
+    "time": 436.94,
+    "en": "B. I'm interested in banking.",
+    "vi": "B. Tôi quan tâm đến ngân hàng."
+  },
+  {
+    "id": "118",
+    "time": 440.52,
+    "en": "C. We should work on it more.",
+    "vi": "C. Chúng ta nên làm việc nhiều hơn về nó."
+  },
+  {
+    "id": "119",
+    "time": 448.12,
+    "en": "Number 16.",
+    "vi": "Số 16"
+  },
+  {
+    "id": "120",
+    "time": 449.06,
+    "en": "Why did you choose this way to Karen's house?",
+    "vi": "Tại sao bạn lại chọn con đường này đến ngôi nhà của Karen?"
+  },
+  {
+    "id": "121",
+    "time": 452.6,
+    "en": "A. It's quicker during rush hour.",
+    "vi": "A. Nó nhanh hơn trong giờ vội vàng."
+  },
+  {
+    "id": "122",
+    "time": 456.04,
+    "en": "B. Because she's highly qualified.",
+    "vi": "B. Bởi vì cô ấy có trình độ cao."
+  },
+  {
+    "id": "123",
+    "time": 459.56,
+    "en": "C. No, I've never been there.",
+    "vi": "C. Không, tôi chưa bao giờ ở đó."
+  },
+  {
+    "id": "124",
+    "time": 467.41,
+    "en": "Number 17.",
+    "vi": "Số 17"
+  },
+  {
+    "id": "125",
+    "time": 468.83,
+    "en": "When did the inspector give his approval for the inventory?",
+    "vi": "Khi nào kiểm tra viên đã phê duyệt cho hàng tồn kho?"
+  },
+  {
+    "id": "126",
+    "time": 472.83,
+    "en": "A. Yes, he managed to prove it.",
+    "vi": "A: Vâng, anh ấy đã chứng minh được điều đó."
+  },
+  {
+    "id": "127",
+    "time": 476.31,
+    "en": "B. Because the inspector wants me to.",
+    "vi": "B. Bởi vì thanh tra muốn tôi."
+  },
+  {
+    "id": "128",
+    "time": 479.93,
+    "en": "C. While he was here earlier today.",
+    "vi": "C. Trong khi ông ấy đã ở đây sớm ngày hôm nay."
+  },
+  {
+    "id": "129",
+    "time": 487.67,
+    "en": "Number 18.",
+    "vi": "Số 18"
+  },
+  {
+    "id": "130",
+    "time": 489.13,
+    "en": "Which part of the workshop was most beneficial to you?",
+    "vi": "Phần nào của hội thảo có lợi nhất cho bạn?"
+  },
+  {
+    "id": "131",
+    "time": 492.61,
+    "en": "A. He sent a part of it.",
+    "vi": "A. Ông đã gửi một phần của nó."
+  },
+  {
+    "id": "132",
+    "time": 495.39,
+    "en": "B. It was a lovely party.",
+    "vi": "B. Đó là một bữa tiệc tuyệt vời."
+  },
+  {
+    "id": "133",
+    "time": 498.63,
+    "en": "C. The team-building session.",
+    "vi": "C. Cuộc họp xây dựng nhóm."
+  },
+  {
+    "id": "134",
+    "time": 501.09,
+    "en": "B. Before we end this meeting, I'd like to take a minute to recognize Janet Kolaski.",
+    "vi": "B. Trước khi kết thúc cuộc họp này, tôi muốn dành một phút để nhận ra Janet Kolaski."
+  },
+  {
+    "id": "135",
+    "time": 507.67,
+    "en": "She's led our department's marketing efforts for the past five years and has shown a tremendous amount of dedication to the company.",
+    "vi": "Cô ấy đã lãnh đạo các nỗ lực tiếp thị của bộ phận của chúng tôi trong năm năm qua và đã thể hiện một số lượng lớn sự cống hiến cho công ty."
+  },
+  {
+    "id": "136",
+    "time": 515.23,
+    "en": "B. Recently, Janet has been focusing on the displays that advertise our new line of smartphones for our booth at next week's trade show.",
+    "vi": "B. Gần đây, Janet đã tập trung vào các màn hình quảng cáo dòng điện thoại thông minh mới của chúng tôi cho gian hàng của chúng tôi tại triển lãm tuần tới."
+  },
+  {
+    "id": "137",
+    "time": 522.23,
+    "en": "B. The displays are very impressive, and I suggest that you drop by the staff lounge after this meeting to have a look at them.",
+    "vi": "B. Các màn hình rất ấn tượng, và tôi khuyên bạn nên bỏ qua phòng khách của nhân viên sau cuộc họp này để xem chúng."
+  },
+  {
+    "id": "138",
+    "time": 529.63,
+    "en": "B. But first, let's have a round of applause to thank Janet for her work and dedication.",
+    "vi": "B. Nhưng trước hết, chúng ta hãy có một vòng vỗ tay để cảm ơn Janet vì công việc và sự cống hiến của cô ấy."
+  },
+  {
+    "id": "139",
+    "time": 536.18,
+    "en": "B. Questions 5 and 6 refer to the following announcement.",
+    "vi": "B. Câu hỏi 5 và 6 đề cập đến thông báo sau."
+  },
+  {
+    "id": "140",
+    "time": 540.88,
+    "en": "B. Good evening, ladies and gentlemen.",
+    "vi": "B. Chào buổi tối, thưa quý vị."
+  },
+  {
+    "id": "141",
+    "time": 543.18,
+    "en": "B. The Royal Gallery will be closing in just 10 minutes, so we ask that you make your way to the nearest exit.",
+    "vi": "B. Phòng trưng bày Hoàng gia sẽ đóng cửa chỉ trong 10 phút, vì vậy chúng tôi yêu cầu bạn đi đến lối ra gần nhất."
+  },
+  {
+    "id": "142",
+    "time": 549.44,
+    "en": "B. For those of you taking the audio tour, please return the audio equipment to the front desk in our lobby.",
+    "vi": "B. Đối với những người trong số các bạn tham gia tour du lịch âm thanh, vui lòng trả lại thiết bị âm thanh cho bàn ở phía trước trong sảnh khách sạn của chúng tôi."
+  },
+  {
+    "id": "143",
+    "time": 556.1,
+    "en": "B. Thank you for visiting us today, and we hope you enjoyed your visit to the gallery.",
+    "vi": "B. Cảm ơn bạn đã ghé thăm chúng tôi hôm nay, và chúng tôi hy vọng bạn thích chuyến thăm của bạn đến phòng trưng bày."
+  },
+  {
+    "id": "144",
+    "time": 561.3,
+    "en": "B. Number 5. What is the main purpose of the announcement?",
+    "vi": "B. Số 5: Mục đích chính của thông báo là gì?"
+  },
+  {
+    "id": "145",
+    "time": 565.56,
+    "en": "B. Number 6. What are the listeners asked to do?",
+    "vi": "B. Số 6: Người nghe được yêu cầu làm gì?"
+  },
+  {
+    "id": "146",
+    "time": 579.07,
+    "en": "B. Questions 7 and 8 refer to the following announcement.",
+    "vi": "B. Câu hỏi 7 và 8 đề cập đến thông báo sau."
+  },
+  {
+    "id": "147",
+    "time": 583.23,
+    "en": "B. Thank you for coming to tonight's performance of The Miracle Maker.",
+    "vi": "B. Cảm ơn bạn đã đến buổi biểu diễn đêm nay của The Miracle Maker."
+  },
+  {
+    "id": "148",
+    "time": 587.49,
+    "en": "B. The play will start shortly, and we'd like to remind you that copies of the script are available for sale in the lobby for $15.",
+    "vi": "B. Trò chơi sẽ bắt đầu sớm, và chúng tôi muốn nhắc nhở bạn rằng các bản sao của kịch bản có sẵn để bán trong sảnh trước với giá $ 15."
+  },
+  {
+    "id": "149",
+    "time": 595.63,
+    "en": "B. For tonight only, if you buy a script, you will also receive a special poster signed by the entire cast.",
+    "vi": "B. Chỉ cho tối nay, nếu bạn mua một kịch bản, bạn cũng sẽ nhận được một poster đặc biệt được ký bởi toàn bộ ban nhạc."
+  },
+  {
+    "id": "150",
+    "time": 603.03,
+    "en": "B. Also, don't forget to pick up a schedule of events for our other performances this year.",
+    "vi": "B. Ngoài ra, đừng quên chọn lịch sự kiện cho các buổi biểu diễn khác của chúng tôi trong năm nay."
+  },
+  {
+    "id": "151",
+    "time": 608.71,
+    "en": "B. Thanks for listening, and enjoy the show.",
+    "vi": "Cảm ơn bạn đã lắng nghe, và tận hưởng chương trình."
+  },
+  {
+    "id": "152",
+    "time": 611.55,
+    "en": "B. Number 7. Where is the announcement being made?",
+    "vi": "B. Số 7: Thông báo được thực hiện ở đâu?"
+  },
+  {
+    "id": "153",
+    "time": 623.18,
+    "en": "B. Number 8. What is offered for free with a purchase?",
+    "vi": "B. Số 8. những gì được cung cấp miễn phí với một mua hàng?"
+  },
+  {
+    "id": "154",
+    "time": 629.92,
+    "en": "B. Thinking about starting your own business?",
+    "vi": "B. Suy nghĩ về việc bắt đầu kinh doanh của riêng bạn?"
+  },
+  {
+    "id": "155",
+    "time": 632.6,
+    "en": "B. The Rixon Center is here to help.",
+    "vi": "B. Trung tâm Rixon ở đây để giúp đỡ."
+  },
+  {
+    "id": "156",
+    "time": 635.44,
+    "en": "B. Since we're government-funded, all resources and services are completely free to the public.",
+    "vi": "B. Vì chúng tôi được chính phủ tài trợ, tất cả các nguồn lực và dịch vụ hoàn toàn miễn phí cho công chúng."
+  },
+  {
+    "id": "157",
+    "time": 641.8,
+    "en": "B. Our mission?",
+    "vi": "B. Nhiệm vụ của chúng tôi?"
+  },
+  {
+    "id": "158",
+    "time": 643.06,
+    "en": "B. To provide guidance and counsel to individuals interested in becoming small business owners.",
+    "vi": "B. Cung cấp hướng dẫn và tư vấn cho các cá nhân quan tâm đến việc trở thành chủ doanh nghiệp nhỏ."
+  },
+  {
+    "id": "159",
+    "time": 648.78,
+    "en": "B. We have an extensive network of offices around the country.",
+    "vi": "B. Chúng tôi có một mạng lưới rộng lớn các văn phòng trên toàn quốc."
+  },
+  {
+    "id": "160",
+    "time": 653.04,
+    "en": "B. Recently, we've opened one here in Keene Township.",
+    "vi": "B. Gần đây, chúng tôi đã mở một ở đây ở Keene Township."
+  },
+  {
+    "id": "161",
+    "time": 656.56,
+    "en": "B. For a list of workshops that are going to be held in Keene, go to our website, rixoncenter.com.",
+    "vi": "B. Để biết danh sách các hội thảo sẽ được tổ chức tại Keene, hãy truy cập trang web của chúng tôi, rixoncenter.com."
+  },
+  {
+    "id": "162",
+    "time": 663.92,
+    "en": "B. We're offering topics such as business plans and networking tactics.",
+    "vi": "B. Chúng tôi đang cung cấp các chủ đề như kế hoạch kinh doanh và chiến thuật mạng."
+  },
+  {
+    "id": "163",
+    "time": 669.66,
+    "en": "B. But don't hesitate.",
+    "vi": "B. Nhưng đừng ngần ngại."
+  },
+  {
+    "id": "164",
+    "time": 671.82,
+    "en": "B. The April 8th workshop is already filled, so take the opportunity to register for any",
+    "vi": "B. Hội thảo ngày 8 tháng 4 đã được lấp đầy, vì vậy hãy tận dụng cơ hội để đăng ký cho bất kỳ"
+  },
+  {
+    "id": "165",
+    "time": 677.5,
+    "en": "of the others now.",
+    "vi": "của những người khác bây giờ."
+  },
+  {
+    "id": "166",
+    "time": 678.92,
+    "en": "B. What does the speaker say about the cost of Rixon Center services?",
+    "vi": "B. Người phát biểu nói gì về chi phí của các dịch vụ Rixon Center?"
+  },
+  {
+    "id": "167",
+    "time": 690.48,
+    "en": "B. Number 96.",
+    "vi": "B. Số 96"
+  },
+  {
+    "id": "168",
+    "time": 692.9,
+    "en": "B. What recently happened in Keene Township?",
+    "vi": "B. Gần đây ở Keene Township đã xảy ra chuyện gì?"
+  },
+  {
+    "id": "169",
+    "time": 703.54,
+    "en": "B. Number 97.",
+    "vi": "B. Số 97"
+  },
+  {
+    "id": "170",
+    "time": 705.7,
+    "en": "B. Look at the graphic.",
+    "vi": "B. Nhìn vào biểu đồ."
+  },
+  {
+    "id": "171",
+    "time": 707.72,
+    "en": "B. Which workshop is currently full?",
+    "vi": "B. Hội thảo nào hiện đang đầy đủ?"
+  },
+  {
+    "id": "172",
+    "time": 722.16,
+    "en": "B. Questions 1 through 3 refer to the following advertisement.",
+    "vi": "B. Câu hỏi 1 đến 3 đề cập đến quảng cáo sau."
+  },
+  {
+    "id": "173",
+    "time": 726.58,
+    "en": "B. Are you a fan of Asian food?",
+    "vi": "Bạn có phải là fan của món ăn châu Á không?"
+  },
+  {
+    "id": "174",
+    "time": 728.76,
+    "en": "B. If so, you will love Saigon House, which is at 66 Helen Street.",
+    "vi": "B. Nếu có, bạn sẽ yêu Saigon House, nằm ở 66 Helen Street."
+  },
+  {
+    "id": "175",
+    "time": 733.6,
+    "en": "B. Try some special Vietnamese dishes for lunch, fresh summer rolls, spicy soups, vegetables and",
+    "vi": "B. Thử một số món ăn đặc biệt của Việt Nam cho bữa trưa, cuộn mùa hè tươi, súp cay, rau và"
+  },
+  {
+    "id": "176",
+    "time": 740.08,
+    "en": "meats.",
+    "vi": "Thịt"
+  },
+  {
+    "id": "177",
+    "time": 740.62,
+    "en": "B. And for dinner, how about a special fusion dish, a world-famous French dish with traditional",
+    "vi": "B. Và cho bữa tối, làm thế nào về một món ăn đặc biệt fusion, một món ăn Pháp nổi tiếng thế giới với truyền thống"
+  },
+  {
+    "id": "178",
+    "time": 746.34,
+    "en": "Vietnamese spices?",
+    "vi": "Thức ăn Việt Nam?"
+  },
+  {
+    "id": "179",
+    "time": 748.28,
+    "en": "B. But what really sets the Saigon House apart is its atmosphere.",
+    "vi": "B. Nhưng điều thực sự làm cho Saigon House khác biệt là bầu không khí của nó."
+  },
+  {
+    "id": "180",
+    "time": 752.12,
+    "en": "B. A tropical beach house with tables and wooden ceiling fans make it open and breezy.",
+    "vi": "B. Một ngôi nhà bãi biển nhiệt đới với bàn và quạt trần gỗ làm cho nó mở và gió."
+  },
+  {
+    "id": "181",
+    "time": 758.4,
+    "en": "B. A life-size sailboat in the main dining room.",
+    "vi": "B. Một chiếc thuyền cỡ sống trong phòng ăn chính."
+  },
+  {
+    "id": "182",
+    "time": 761.76,
+    "en": "B. We hope that before long, you will come and see for yourself.",
+    "vi": "B. Chúng tôi hy vọng rằng sớm, bạn sẽ đến và xem cho chính mình."
+  },
+  {
+    "id": "183",
+    "time": 765.62,
+    "en": "B. Number 1.",
+    "vi": "B. Số 1."
+  },
+  {
+    "id": "184",
+    "time": 768.84,
+    "en": "B. What is the advertisement about?",
+    "vi": "B. Quảng cáo là gì?"
+  },
+  {
+    "id": "185",
+    "time": 779.22,
+    "en": "B. Number 2.",
+    "vi": "B. Số 2."
+  },
+  {
+    "id": "186",
+    "time": 780.56,
+    "en": "B. What is mentioned about Saigon House?",
+    "vi": "B. Những gì đã được đề cập về Saigon House?"
+  },
+  {
+    "id": "187",
+    "time": 791.3,
+    "en": "B. Number 3.",
+    "vi": "B. Số 3."
+  },
+  {
+    "id": "188",
+    "time": 792.94,
+    "en": "B. What can be seen in one of the dining rooms?",
+    "vi": "B. Những gì có thể được nhìn thấy trong một trong những phòng ăn?"
+  },
+  {
+    "id": "189",
+    "time": 803.67,
+    "en": "B. Questions 4 through 6 refer to the following announcement.",
+    "vi": "B. Câu hỏi 4 đến 6 đề cập đến thông báo sau."
+  },
+  {
+    "id": "190",
+    "time": 807.81,
+    "en": "B. The company picnic will be held at Green Tree Park next Friday.",
+    "vi": "B. Công ty Picnic sẽ được tổ chức tại Công viên Green Tree vào thứ Sáu tới."
+  },
+  {
+    "id": "191",
+    "time": 812.47,
+    "en": "Nancy Hadley has arranged many games and activities, and our cafeteria staff will provide all the",
+    "vi": "Nancy Hadley đã sắp xếp nhiều trò chơi và các hoạt động, và nhân viên quán cà phê của chúng tôi sẽ cung cấp tất cả các"
+  },
+  {
+    "id": "192",
+    "time": 818.67,
+    "en": "food.",
+    "vi": "thực phẩm"
+  },
+  {
+    "id": "193",
+    "time": 819.25,
+    "en": "B. If it rains, we'll all go to the Elm restaurant for lunch.",
+    "vi": "Nếu trời mưa, tất cả chúng ta sẽ đi ăn trưa tại nhà hàng Elm."
+  },
+  {
+    "id": "194",
+    "time": 822.95,
+    "en": "B. Parking is free inside the park, but in order to avoid traffic jams, please use public",
+    "vi": "B. Bãi đậu xe miễn phí bên trong công viên, nhưng để tránh tắc nghẽn giao thông, vui lòng sử dụng công cộng"
+  },
+  {
+    "id": "195",
+    "time": 828.99,
+    "en": "transportation if possible.",
+    "vi": "vận chuyển nếu có thể."
+  },
+  {
+    "id": "196",
+    "time": 830.59,
+    "en": "B. There are buses leaving at five-minute intervals in the city.",
+    "vi": "B. Có những chiếc xe buýt khởi hành trong khoảng thời gian 5 phút trong thành phố."
+  },
+  {
+    "id": "197",
+    "time": 834.01,
+    "en": "B. We look forward to seeing everyone there.",
+    "vi": "B. Chúng tôi mong được gặp tất cả mọi người ở đó."
+  },
+  {
+    "id": "198",
+    "time": 838.8,
+    "en": "B. Number 4.",
+    "vi": "B. Số 4."
+  },
+  {
+    "id": "199",
+    "time": 840.08,
+    "en": "B. Where will the company picnic be held if it doesn't rain?",
+    "vi": "B. Đi dã ngoại sẽ diễn ra ở đâu nếu không có mưa?"
+  },
+  {
+    "id": "200",
+    "time": 851.35,
+    "en": "B. Number 5.",
+    "vi": "B. Số 5."
+  },
+  {
+    "id": "201",
+    "time": 853.17,
+    "en": "B. Who will be providing the food?",
+    "vi": "B. Ai sẽ cung cấp thức ăn?"
+  },
+  {
+    "id": "202",
+    "time": 855.37,
+    "en": "B. Number 6.",
+    "vi": "B. Số 6"
+  },
+  {
+    "id": "203",
+    "time": 864.42,
+    "en": "B. Who will be attending the picnic?",
+    "vi": "B. Ai sẽ tham dự buổi dã ngoại?"
+  },
+  {
+    "id": "204",
+    "time": 866.74,
+    "en": "B. Questions 7 through 9 refer to the following notice.",
+    "vi": "B. Câu hỏi 7 đến 9 đề cập đến thông báo sau."
+  },
+  {
+    "id": "205",
+    "time": 878.06,
+    "en": "B. This notice is for all passengers for the 430 ferry to Mary Island.",
+    "vi": "B. Thông báo này áp dụng cho tất cả hành khách trên phà 430 đến Đảo Mary."
+  },
+  {
+    "id": "206",
+    "time": 883.52,
+    "en": "B. There will be at least a two-hour delay in departure.",
+    "vi": "B. Sẽ có ít nhất hai giờ trễ khi khởi hành."
+  },
+  {
+    "id": "207",
+    "time": 886.56,
+    "en": "B. The boat will be late because of strong winds.",
+    "vi": "B. Tàu sẽ đến muộn vì gió mạnh."
+  },
+  {
+    "id": "208",
+    "time": 890.08,
+    "en": "B. You should be able to board by six o'clock.",
+    "vi": "B. Bạn nên có thể lên tàu vào lúc sáu giờ."
+  },
+  {
+    "id": "209",
+    "time": 893.08,
+    "en": "B. Please return to the boarding area at that time.",
+    "vi": "B. Vui lòng quay lại khu vực cất cánh vào thời điểm đó."
+  },
+  {
+    "id": "210",
+    "time": 896.44,
+    "en": "B. If you do not arrive by then, we will leave the port without delay.",
+    "vi": "B. Nếu bạn không đến trước đó, chúng tôi sẽ rời cảng mà không chậm trễ."
+  },
+  {
+    "id": "211",
+    "time": 900.52,
+    "en": "B. Exceptions will not be made.",
+    "vi": "B. Không được thực hiện ngoại lệ."
+  },
+  {
+    "id": "212",
+    "time": 902.74,
+    "en": "B. Please be careful so this does not happen.",
+    "vi": "B. Xin hãy cẩn thận để điều này không xảy ra."
+  },
+  {
+    "id": "213",
+    "time": 906.8,
+    "en": "B. Number 7.",
+    "vi": "B. Số 7."
+  },
+  {
+    "id": "214",
+    "time": 908.16,
+    "en": "B. Why is the boat departing late?",
+    "vi": "B. Tại sao tàu đi trễ?"
+  },
+  {
+    "id": "215",
+    "time": 918.54,
+    "en": "B. Number 8.",
+    "vi": "B. Số 8."
+  },
+  {
+    "id": "216",
+    "time": 919.86,
+    "en": "B. What time can the passengers board after the delay?",
+    "vi": "B. Hành khách có thể lên máy bay vào lúc nào sau khi bị trễ?"
+  },
+  {
+    "id": "217",
+    "time": 923.52,
+    "en": "B. Number 9.",
+    "vi": "B. Số 9"
+  },
+  {
+    "id": "218",
+    "time": 932.94,
+    "en": "B. What does the announcement ask the passengers to do?",
+    "vi": "B. Thông báo yêu cầu hành khách làm gì?"
+  },
+  {
+    "id": "219",
+    "time": 936.22,
+    "en": "So...",
+    "vi": "Như vậy..."
+  }
+]
