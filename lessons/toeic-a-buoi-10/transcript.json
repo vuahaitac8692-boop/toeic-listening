@@ -1,0 +1,770 @@
+[
+  {
+    "id": "1",
+    "time": 0.82,
+    "en": "Number one. A. The doors of the train are closed. B. The train is pulling into the station. C. The train conductor is greeting the passengers. D. The passengers are boarding the train.",
+    "vi": "Số 1.A. Cửa tàu đóng lại.B. Tàu đang kéo vào nhà ga.C. Tài xế tàu đang chào đón hành khách.D. Hành khách đang lên tàu."
+  },
+  {
+    "id": "2",
+    "time": 20.92,
+    "en": "Number two. A. The people are in a line to get food. B. The tables have been arranged in rows. C. The diners are eating on picnic tables. D. A concert is just beginning.",
+    "vi": "Số hai.A. Mọi người đang ở trong một hàng để nhận thức ăn.B. Các bàn đã được sắp xếp theo hàng.C. Những người ăn tối đang ăn trên bàn picnic.D. Một buổi hòa nhạc chỉ mới bắt đầu."
+  },
+  {
+    "id": "3",
+    "time": 38.66,
+    "en": "Number three. A. They're watching a slideshow. B. The men are all smiling at each other. C. Two of the men are pointing at the chart. D. The men are looking at a blueprint.",
+    "vi": "A. Họ đang xem một chương trình chiếu. B. Tất cả những người đàn ông đều mỉm cười với nhau. C. Hai người đàn ông đang chỉ vào biểu đồ. D. Những người đàn ông đang nhìn vào một bản thảo."
+  },
+  {
+    "id": "4",
+    "time": 62.39,
+    "en": "Number four. A. The beach is closed to the public. B. The waves are crashing on the shore. C. The boat is sailing on the sea.",
+    "vi": "Số bốn.A. Bãi biển đóng cửa cho công chúng.B. Các làn sóng đang va chạm trên bờ.C. Tàu đang đi trên biển."
+  },
+  {
+    "id": "5",
+    "time": 75.83,
+    "en": "D. The people are walking along the beach. Number five. A. They're climbing up the staircase. B. They're getting off the airplane. C. They're moving their luggage. D. They're taking their seats in the plane.",
+    "vi": "D. Mọi người đang đi bộ dọc theo bãi biển. số năm. A. Họ đang leo lên cầu thang. B. Họ đang xuống máy bay. C. Họ đang di chuyển hành lý của họ. D. Họ đang ngồi trên máy bay."
+  },
+  {
+    "id": "6",
+    "time": 100.89,
+    "en": "Number six. A. People are waiting in line. B. A customer is checking out. C. A woman is placing her tray onto the counter. D. A man is taking off his apron.",
+    "vi": "Số sáu.A. Mọi người đang chờ đợi trong hàng.B. Một khách hàng đang kiểm tra.C. Một người phụ nữ đang đặt đĩa của cô ấy trên đĩa.D. Một người đàn ông đang cởi áo khoác của mình."
+  },
+  {
+    "id": "7",
+    "time": 118.69,
+    "en": "Number seven. A. They're exchanging business cards. B. All of the women have their name tags on. C. They are having a discussion at a round table. D. Some of the people are shaking hands.",
+    "vi": "Số bảy.A. Họ đang trao đổi danh thiếp.B. Tất cả phụ nữ đều có thẻ tên của họ.C. Họ đang có một cuộc thảo luận tại một bàn tròn.D. Một số người đang lắc tay."
+  },
+  {
+    "id": "8",
+    "time": 143.15,
+    "en": "Number eight. A. Several clouds are moving in. B. A guide is giving an explanation. C. Some of the people are reading books.",
+    "vi": "Số tám.A. Một số đám mây đang di chuyển.B. Một hướng dẫn viên đang đưa ra một lời giải thích.C. Một số người đang đọc sách."
+  },
+  {
+    "id": "9",
+    "time": 155.31,
+    "en": "D. The flowers are planting in a row. Number nine. A. Some of the people are dancing.",
+    "vi": "D. Những bông hoa đang trồng một hàng. số chín.A. Một số người đang nhảy múa."
+  },
+  {
+    "id": "10",
+    "time": 168.05,
+    "en": "B. People are marching in the same direction. C. All of the people are holding pickets.",
+    "vi": "B. Mọi người đang diễu hành theo cùng một hướng. C. Tất cả mọi người đang cầm cờ."
+  },
+  {
+    "id": "11",
+    "time": 175.59,
+    "en": "D. One man is packing his luggage. Number ten. A. One of the men is walking up the ladder.",
+    "vi": "D. Một người đàn ông đang đóng gói hành lý. số mười.A. Một người đàn ông đang đi lên cầu thang."
+  },
+  {
+    "id": "12",
+    "time": 187.64,
+    "en": "B. All of the people are collaborating at a construction site.",
+    "vi": "B. Tất cả mọi người đang hợp tác trong một công trình xây dựng."
+  },
+  {
+    "id": "13",
+    "time": 193.74,
+    "en": "C. They are carrying a steel bar.",
+    "vi": "C. Họ đang mang một thanh thép."
+  },
+  {
+    "id": "14",
+    "time": 197.24,
+    "en": "D. The entire building is covered with vinyl layers.",
+    "vi": "D. Toàn bộ tòa nhà được bao phủ bởi các lớp vinyl."
+  },
+  {
+    "id": "15",
+    "time": 206.26,
+    "en": "Number eleven. A. A crew is working on the rooftop.",
+    "vi": "Số 11: A. Một phi hành đoàn đang làm việc trên mái nhà."
+  },
+  {
+    "id": "16",
+    "time": 211.5,
+    "en": "B. There is a crane full of materials.",
+    "vi": "B. Có một vòi nước đầy vật liệu."
+  },
+  {
+    "id": "17",
+    "time": 214.8,
+    "en": "C. One of the men is tossing down a brick.",
+    "vi": "C. Một trong những người đàn ông đang ném xuống một viên gạch."
+  },
+  {
+    "id": "18",
+    "time": 219.48,
+    "en": "D. They are having a conversation.",
+    "vi": "D. Họ đang có một cuộc trò chuyện."
+  },
+  {
+    "id": "19",
+    "time": 226.49,
+    "en": "Number twelve.",
+    "vi": "Số 12"
+  },
+  {
+    "id": "20",
+    "time": 228.19,
+    "en": "A. The man is paying for some items.",
+    "vi": "A. Người đàn ông đang trả tiền cho một số mặt hàng."
+  },
+  {
+    "id": "21",
+    "time": 232.07,
+    "en": "B. The man is holding onto the cart.",
+    "vi": "B. Người đàn ông đang cầm trên xe."
+  },
+  {
+    "id": "22",
+    "time": 236.25,
+    "en": "C. The man is displaying the products.",
+    "vi": "C. Người đàn ông đang trưng bày các sản phẩm."
+  },
+  {
+    "id": "23",
+    "time": 240.31,
+    "en": "D. The man is reaching for the items on the shelves.",
+    "vi": "D. Người đàn ông đang tiếp cận các mặt hàng trên kệ."
+  },
+  {
+    "id": "24",
+    "time": 244.51,
+    "en": "A. He is addressing the audience.",
+    "vi": "A. Anh ta đang nói chuyện với khán giả."
+  },
+  {
+    "id": "25",
+    "time": 256.9,
+    "en": "B. He is shaking his hand.",
+    "vi": "B. Anh ta đang lắc tay."
+  },
+  {
+    "id": "26",
+    "time": 260.56,
+    "en": "C. He is speaking into the microphone.",
+    "vi": "C. Anh ấy đang nói chuyện với micro."
+  },
+  {
+    "id": "27",
+    "time": 264.78,
+    "en": "D. He is putting on his jacket.",
+    "vi": "D. Anh ta đang mặc áo khoác của mình."
+  },
+  {
+    "id": "28",
+    "time": 272.84,
+    "en": "A. People are playing the same instruments.",
+    "vi": "A. Mọi người đang chơi cùng một công cụ."
+  },
+  {
+    "id": "29",
+    "time": 276.82,
+    "en": "B. The band is marching in lines.",
+    "vi": "B. Ban nhạc đang di chuyển theo các dòng."
+  },
+  {
+    "id": "30",
+    "time": 280.5,
+    "en": "C. People are purchasing their instruments.",
+    "vi": "C. Người ta đang mua các công cụ của họ."
+  },
+  {
+    "id": "31",
+    "time": 283.98,
+    "en": "D. Some people are carrying water pipes.",
+    "vi": "D. Một số người đang mang đường ống nước."
+  },
+  {
+    "id": "32",
+    "time": 293.11,
+    "en": "A. The pitcher is hanging on the wall.",
+    "vi": "A. Người thợ mộc đang treo trên tường."
+  },
+  {
+    "id": "33",
+    "time": 296.89,
+    "en": "B. People are entering the hall.",
+    "vi": "B. Mọi người đang bước vào phòng."
+  },
+  {
+    "id": "34",
+    "time": 300.43,
+    "en": "C. People are registering for a workshop.",
+    "vi": "C. Mọi người đang đăng ký cho một hội thảo."
+  },
+  {
+    "id": "35",
+    "time": 304.77,
+    "en": "D. One of the men is leaning onto the counter.",
+    "vi": "D. Một trong những người đàn ông đang nghiêng về phía đồng hồ."
+  },
+  {
+    "id": "36",
+    "time": 313.61,
+    "en": "A. One woman is pouring water into the bottle.",
+    "vi": "A. Một người phụ nữ đang đổ nước vào chai."
+  },
+  {
+    "id": "37",
+    "time": 317.43,
+    "en": "B. One of the women is holding a bottle in her hand.",
+    "vi": "B. Một trong những người phụ nữ đang cầm một chai trong tay."
+  },
+  {
+    "id": "38",
+    "time": 322.29,
+    "en": "C. The women are standing in a group.",
+    "vi": "C. Phụ nữ đứng trong một nhóm."
+  },
+  {
+    "id": "39",
+    "time": 326.05,
+    "en": "D. The women are walking toward the building entrance.",
+    "vi": "D. Phụ nữ đang đi bộ về phía lối vào của tòa nhà."
+  },
+  {
+    "id": "40",
+    "time": 335,
+    "en": "A. They're facing the same direction.",
+    "vi": "A. Họ đang hướng về cùng một hướng."
+  },
+  {
+    "id": "41",
+    "time": 339.26,
+    "en": "B. They're installing a projector.",
+    "vi": "B. Họ đang cài đặt một máy chiếu."
+  },
+  {
+    "id": "42",
+    "time": 342.66,
+    "en": "C. They're observing a computer screen.",
+    "vi": "C. Họ đang quan sát một màn hình máy tính."
+  },
+  {
+    "id": "43",
+    "time": 346.8,
+    "en": "D. They're working around a table.",
+    "vi": "D. Họ đang làm việc xung quanh một cái bàn."
+  },
+  {
+    "id": "44",
+    "time": 355,
+    "en": "A. Some people are sitting in a field.",
+    "vi": "A. Một số người đang ngồi trên một cánh đồng."
+  },
+  {
+    "id": "45",
+    "time": 359.26,
+    "en": "B. Some people are going hiking.",
+    "vi": "B. Một số người đi lang thang."
+  },
+  {
+    "id": "46",
+    "time": 363.62,
+    "en": "C. All of the people are setting up camp.",
+    "vi": "C. Tất cả mọi người đang thiết lập trại."
+  },
+  {
+    "id": "47",
+    "time": 367.64,
+    "en": "D. All of the people are wearing hats.",
+    "vi": "D. Tất cả mọi người đều mặc mũ."
+  },
+  {
+    "id": "48",
+    "time": 377.76,
+    "en": "A. They're sitting in the clubhouse.",
+    "vi": "A. Họ đang ngồi trong câu lạc bộ."
+  },
+  {
+    "id": "49",
+    "time": 381.54,
+    "en": "B. They're resting on a park bench.",
+    "vi": "B. Họ đang nghỉ ngơi trên một băng ghế công viên."
+  },
+  {
+    "id": "50",
+    "time": 385.72,
+    "en": "C. They're carrying their bags.",
+    "vi": "C. Họ đang mang hành lý của họ."
+  },
+  {
+    "id": "51",
+    "time": 390.06,
+    "en": "D. They're swinging their clubs.",
+    "vi": "D. Họ đang swinging các câu lạc bộ của họ."
+  },
+  {
+    "id": "52",
+    "time": 392.92,
+    "en": "A. The man is peeling the watermelon.",
+    "vi": "A. Người đàn ông đang tẩy nước dưa hấu."
+  },
+  {
+    "id": "53",
+    "time": 401.65,
+    "en": "B. The woman is chopping some vegetables.",
+    "vi": "B. Người phụ nữ đang cắt một số loại rau."
+  },
+  {
+    "id": "54",
+    "time": 406.23,
+    "en": "C. The people are enjoying a picnic outdoors.",
+    "vi": "C. Người dân đang tận hưởng một chuyến dã ngoại ngoài trời."
+  },
+  {
+    "id": "55",
+    "time": 410.71,
+    "en": "D. The diners are eating some fruit.",
+    "vi": "D. Những người ăn cơm đang ăn một số trái cây."
+  },
+  {
+    "id": "56",
+    "time": 420.47,
+    "en": "Questions 44 through 46 refer to the following conversation.",
+    "vi": "Câu hỏi 44 đến 46 đề cập đến cuộc trò chuyện sau."
+  },
+  {
+    "id": "57",
+    "time": 425.99,
+    "en": "Hello. This is Wendy Rahn from Silver Fork Engineering.",
+    "vi": "Đây là Wendy Rahn từ Silver Fork Engineering."
+  },
+  {
+    "id": "58",
+    "time": 429.69,
+    "en": "C. I'm calling about some of the air conditioning units in our office building.",
+    "vi": "C. Tôi đang gọi về một số đơn vị điều hòa không khí trong tòa nhà văn phòng của chúng tôi."
+  },
+  {
+    "id": "59",
+    "time": 434.07,
+    "en": "C. Three of them are extremely loud and have been distracting our employees.",
+    "vi": "C. Ba trong số đó rất ồn ào và đã làm phiền nhân viên của chúng tôi."
+  },
+  {
+    "id": "60",
+    "time": 437.93,
+    "en": "C. Could you please send a technician to look at them tomorrow?",
+    "vi": "C. Xin vui lòng gửi một kỹ thuật viên để xem họ vào ngày mai?"
+  },
+  {
+    "id": "61",
+    "time": 440.87,
+    "en": "B. I'm sorry, but all of our technicians are booked through Thursday.",
+    "vi": "B. Tôi xin lỗi, nhưng tất cả các kỹ thuật viên của chúng tôi đều được đặt phòng cho đến thứ Năm."
+  },
+  {
+    "id": "62",
+    "time": 444.53,
+    "en": "C. With the hot weather, we've been repairing a lot of air conditioners lately.",
+    "vi": "C. Với thời tiết nóng, chúng tôi đã sửa chữa rất nhiều điều hòa không khí gần đây."
+  },
+  {
+    "id": "63",
+    "time": 448.55,
+    "en": "C. However, one is available this Friday.",
+    "vi": "C. Tuy nhiên, một có sẵn vào thứ Sáu này."
+  },
+  {
+    "id": "64",
+    "time": 451.25,
+    "en": "C. Would it be acceptable for him to stop by on that day instead?",
+    "vi": "C. Liệu nó có thể chấp nhận được cho anh ta dừng lại vào ngày đó thay vào đó?"
+  },
+  {
+    "id": "65",
+    "time": 455.27,
+    "en": "C. That would work.",
+    "vi": "C. Điều đó sẽ hoạt động."
+  },
+  {
+    "id": "66",
+    "time": 456.13,
+    "en": "C. We're holding a staff picnic on Friday, so there won't be anyone here to get in the repair person's way.",
+    "vi": "C. Chúng tôi đang tổ chức một buổi dã ngoại cho nhân viên vào thứ Sáu, vì vậy sẽ không có ai ở đây để đi vào con đường của người sửa chữa."
+  },
+  {
+    "id": "67",
+    "time": 461.67,
+    "en": "C. The building manager can give him access to our office.",
+    "vi": "C. Người quản lý tòa nhà có thể cho anh ta quyền truy cập vào văn phòng của chúng tôi."
+  },
+  {
+    "id": "68",
+    "time": 466.76,
+    "en": "C. Number 44.",
+    "vi": "C. Số 44"
+  },
+  {
+    "id": "69",
+    "time": 468.36,
+    "en": "C. According to the woman, what has caused a distraction?",
+    "vi": "C. Theo người phụ nữ, điều gì đã gây ra sự phân tâm?"
+  },
+  {
+    "id": "70",
+    "time": 479.99,
+    "en": "C. Number 45.",
+    "vi": "C. Số 45"
+  },
+  {
+    "id": "71",
+    "time": 481.99,
+    "en": "C. What does the woman ask the man to do?",
+    "vi": "C. Người phụ nữ yêu cầu người đàn ông làm gì?"
+  },
+  {
+    "id": "72",
+    "time": 492.61,
+    "en": "C. Number 46.",
+    "vi": "C. Số 46"
+  },
+  {
+    "id": "73",
+    "time": 494.81,
+    "en": "C. What is probably going to take place on Friday?",
+    "vi": "C. Điều gì có thể sẽ xảy ra vào thứ Sáu?"
+  },
+  {
+    "id": "74",
+    "time": 504.18,
+    "en": "C. Questions 47 through 49 refer to the following conversation.",
+    "vi": "C. Các câu hỏi 47 đến 49 đề cập đến cuộc trò chuyện sau."
+  },
+  {
+    "id": "75",
+    "time": 510.36,
+    "en": "C. I was trying to make a color copy of our new survey forms, but it seems the printer is out of ink.",
+    "vi": "C. Tôi đã cố gắng để làm một bản sao màu của các mẫu khảo sát mới của chúng tôi, nhưng có vẻ như máy in không có mực."
+  },
+  {
+    "id": "76",
+    "time": 516.26,
+    "en": "C. Do you know where we keep the cartridges?",
+    "vi": "C. Bạn có biết chúng tôi giữ các hộp mực ở đâu không?"
+  },
+  {
+    "id": "77",
+    "time": 518.6,
+    "en": "C. They are usually in the storage cupboard in the staff room, but I think we're out.",
+    "vi": "C. Họ thường ở trong tủ lưu trữ trong phòng nhân viên, nhưng tôi nghĩ chúng tôi đã ra ngoài."
+  },
+  {
+    "id": "78",
+    "time": 523.34,
+    "en": "C. I'm going to the office supply store after lunch, so I can get a case of them while I'm there.",
+    "vi": "C. Tôi sẽ đến cửa hàng cung cấp văn phòng sau bữa trưa, vì vậy tôi có thể nhận được một trường hợp của họ trong khi tôi ở đó."
+  },
+  {
+    "id": "79",
+    "time": 529.04,
+    "en": "C. Perfect.",
+    "vi": "C. hoàn hảo"
+  },
+  {
+    "id": "80",
+    "time": 529.66,
+    "en": "C. Could you also pick up some additional things from the store?",
+    "vi": "C. Bạn có thể lấy thêm một số thứ khác từ cửa hàng không?"
+  },
+  {
+    "id": "81",
+    "time": 533.28,
+    "en": "C. I'm running low on pens, folders, and a couple of other items.",
+    "vi": "C. Tôi đang chạy thấp trên bút chì, thư mục và một vài mặt hàng khác."
+  },
+  {
+    "id": "82",
+    "time": 537.44,
+    "en": "C. Sure.",
+    "vi": "C chắc chắn."
+  },
+  {
+    "id": "83",
+    "time": 538.26,
+    "en": "C. Just email me a list of what you need within the next 30 minutes, and I'll be sure to get everything for you.",
+    "vi": "C. Chỉ cần gửi cho tôi một danh sách những gì bạn cần trong vòng 30 phút tiếp theo, và tôi sẽ chắc chắn để có được tất cả mọi thứ cho bạn."
+  },
+  {
+    "id": "84",
+    "time": 545.58,
+    "en": "C. Number 47.",
+    "vi": "C. Số 47"
+  },
+  {
+    "id": "85",
+    "time": 547.44,
+    "en": "C. What is the woman's problem?",
+    "vi": "C. Vấn đề của phụ nữ là gì?"
+  },
+  {
+    "id": "86",
+    "time": 557.38,
+    "en": "C. Number 48.",
+    "vi": "C. Số 48"
+  },
+  {
+    "id": "87",
+    "time": 559.2,
+    "en": "C. Where is the man going this afternoon?",
+    "vi": "C. Chiều nay người đàn ông này đi đâu?"
+  },
+  {
+    "id": "88",
+    "time": 569.94,
+    "en": "C. Number 49.",
+    "vi": "C. Số 49"
+  },
+  {
+    "id": "89",
+    "time": 571.9,
+    "en": "C. What will the woman most likely send the man?",
+    "vi": "C. Phụ nữ có khả năng sẽ gửi gì cho người đàn ông?"
+  },
+  {
+    "id": "90",
+    "time": 575.08,
+    "en": "C. Questions 50 through 52 refer to the following conversation.",
+    "vi": "C. Câu hỏi 50 đến 52 đề cập đến cuộc trò chuyện sau."
+  },
+  {
+    "id": "91",
+    "time": 589.17,
+    "en": "C. Thanks for returning my call so quickly, Derek.",
+    "vi": "C. Cảm ơn bạn đã trả lại cuộc gọi của tôi rất nhanh, Derek."
+  },
+  {
+    "id": "92",
+    "time": 592.29,
+    "en": "C. There's a problem with the projector in our boardroom.",
+    "vi": "C. Có một vấn đề với máy chiếu trong phòng hội đồng của chúng tôi."
+  },
+  {
+    "id": "93",
+    "time": 595.31,
+    "en": "C. Someone knocked it off the table, and now it doesn't work properly.",
+    "vi": "C. Ai đó đã ném nó ra khỏi bàn, và bây giờ nó không hoạt động đúng cách."
+  },
+  {
+    "id": "94",
+    "time": 599.77,
+    "en": "C. Oh, no.",
+    "vi": "C. Vâng, không có"
+  },
+  {
+    "id": "95",
+    "time": 600.55,
+    "en": "C. We bought that less than a month ago.",
+    "vi": "C. Chúng tôi đã mua nó ít hơn một tháng trước."
+  },
+  {
+    "id": "96",
+    "time": 602.81,
+    "en": "C. Plus, I'll need it when I give a presentation to the board of directors this afternoon.",
+    "vi": "C. Thêm vào đó, tôi sẽ cần nó khi tôi trình bày cho hội đồng quản trị vào chiều nay."
+  },
+  {
+    "id": "97",
+    "time": 607.75,
+    "en": "C. That's why I'm contacting you.",
+    "vi": "C. Đó là lý do tại sao tôi liên lạc với bạn."
+  },
+  {
+    "id": "98",
+    "time": 610.31,
+    "en": "C. Fortunately, it turns on, but it's making a buzzing sound.",
+    "vi": "C. May mắn thay, nó bật lên, nhưng nó đang tạo ra một âm thanh buzzing."
+  },
+  {
+    "id": "99",
+    "time": 614.61,
+    "en": "C. Well, at least it's operating.",
+    "vi": "C. Ít nhất là nó đang hoạt động."
+  },
+  {
+    "id": "100",
+    "time": 616.99,
+    "en": "C. You know, I just heard that the IT department doesn't have many requests to deal with today.",
+    "vi": "C. Bạn biết, tôi vừa nghe nói rằng bộ phận CNTT không có nhiều yêu cầu để xử lý ngày hôm nay."
+  },
+  {
+    "id": "101",
+    "time": 622.55,
+    "en": "C. Maybe I can get someone to look at it quickly and confirm that it's fine.",
+    "vi": "C. Có lẽ tôi có thể khiến ai đó nhanh chóng xem xét nó và xác nhận rằng nó ổn."
+  },
+  {
+    "id": "102",
+    "time": 628.26,
+    "en": "C. Number 50.",
+    "vi": "C. Số 50"
+  },
+  {
+    "id": "103",
+    "time": 630.26,
+    "en": "C. What is the problem?",
+    "vi": "C. Vấn đề là gì?"
+  },
+  {
+    "id": "104",
+    "time": 640.3,
+    "en": "C. Number 51.",
+    "vi": "C. Số 51"
+  },
+  {
+    "id": "105",
+    "time": 642.2,
+    "en": "C. What is scheduled to happen in the afternoon?",
+    "vi": "C. Những gì dự kiến sẽ xảy ra vào buổi chiều?"
+  },
+  {
+    "id": "106",
+    "time": 654,
+    "en": "C. Number 52.",
+    "vi": "C. Số 52"
+  },
+  {
+    "id": "107",
+    "time": 655.88,
+    "en": "C. What does the man imply about the IT department?",
+    "vi": "C. Người đàn ông có ý nghĩa gì về bộ phận IT?"
+  },
+  {
+    "id": "108",
+    "time": 667.79,
+    "en": "C. Questions 56 through 58 refer to the following conversation.",
+    "vi": "C. Câu hỏi 56 đến 58 đề cập đến cuộc đối thoại sau."
+  },
+  {
+    "id": "109",
+    "time": 673.95,
+    "en": "C. Hi, Alice. This is Tim calling from the warehouse.",
+    "vi": "C. Hi, Alice. Đây là Tim gọi từ kho."
+  },
+  {
+    "id": "110",
+    "time": 677.21,
+    "en": "C. The air conditioner at our facility has stopped operating.",
+    "vi": "C. Máy điều hòa không khí tại cơ sở của chúng tôi đã ngừng hoạt động."
+  },
+  {
+    "id": "111",
+    "time": 680.51,
+    "en": "C. It's almost impossible to work in this heat.",
+    "vi": "C. Gần như không thể làm việc trong nhiệt độ này."
+  },
+  {
+    "id": "112",
+    "time": 683.41,
+    "en": "C. Could you send someone up to fix it?",
+    "vi": "C. Bạn có thể gửi ai đó để sửa nó không?"
+  },
+  {
+    "id": "113",
+    "time": 685.99,
+    "en": "C. Yes.",
+    "vi": "C. Có"
+  },
+  {
+    "id": "114",
+    "time": 686.57,
+    "en": "C. The facility manager and I were informed about that yesterday",
+    "vi": "C. Người quản lý cơ sở và tôi đã được thông báo về điều đó ngày hôm qua"
+  },
+  {
+    "id": "115",
+    "time": 689.91,
+    "en": "C. And sent a technician to check it out.",
+    "vi": "C. Và gửi một kỹ thuật viên để kiểm tra nó."
+  },
+  {
+    "id": "116",
+    "time": 692.53,
+    "en": "C. He said the machine is old, and replacement parts are no longer available.",
+    "vi": "C. Ông nói máy đã cũ, và các bộ phận thay thế không còn có sẵn."
+  },
+  {
+    "id": "117",
+    "time": 697.29,
+    "en": "C. So we have ordered an entirely new machine.",
+    "vi": "C. Vì vậy, chúng tôi đã đặt hàng một máy hoàn toàn mới."
+  },
+  {
+    "id": "118",
+    "time": 699.97,
+    "en": "C. But unfortunately, you'll have to deal with the heat for today,",
+    "vi": "C. Nhưng thật không may, bạn sẽ phải đối phó với sự nóng bỏng cho ngày hôm nay,"
+  },
+  {
+    "id": "119",
+    "time": 704.35,
+    "en": "since it isn't going to arrive until tomorrow.",
+    "vi": "Vì nó sẽ không đến cho đến ngày mai."
+  },
+  {
+    "id": "120",
+    "time": 707.09,
+    "en": "C. Sorry.",
+    "vi": "C. Xin lỗi"
+  },
+  {
+    "id": "121",
+    "time": 708.39,
+    "en": "C. Well, I suppose we will have to make do until then.",
+    "vi": "C. Vâng, tôi đoán chúng ta sẽ phải làm việc cho đến khi đó."
+  },
+  {
+    "id": "122",
+    "time": 711.39,
+    "en": "C. Maybe I can find some fans to use in the meantime.",
+    "vi": "C. Có lẽ tôi có thể tìm thấy một số người hâm mộ để sử dụng trong khi đó."
+  },
+  {
+    "id": "123",
+    "time": 716.45,
+    "en": "C. Number 56.",
+    "vi": "C. Số 56"
+  },
+  {
+    "id": "124",
+    "time": 717.99,
+    "en": "C. What is the man's problem?",
+    "vi": "C. Vấn đề của người đàn ông là gì?"
+  },
+  {
+    "id": "125",
+    "time": 728.24,
+    "en": "C. Number 57.",
+    "vi": "C. Số 57"
+  },
+  {
+    "id": "126",
+    "time": 730.22,
+    "en": "C. What will happen tomorrow?",
+    "vi": "C. Ngày mai sẽ xảy ra chuyện gì?"
+  },
+  {
+    "id": "127",
+    "time": 740.23,
+    "en": "C. Number 58.",
+    "vi": "C. Số 58"
+  },
+  {
+    "id": "128",
+    "time": 742.19,
+    "en": "C. What will the man most likely do?",
+    "vi": "C. Người đàn ông sẽ làm gì nhiều nhất?"
+  }
+]
