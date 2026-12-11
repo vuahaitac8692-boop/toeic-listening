@@ -28,5 +28,11 @@
     "title": "Buổi 8 Part 2 + Part 4",
     "audio": "lessons/buoi-8-part-2-part-4/audio.mp3",
     "transcript": "lessons/buoi-8-part-2-part-4/transcript.json"
+  },
+  {
+    "id": "toeic-a-buoi-10",
+    "title": "TOEIC A - Buổi 10",
+    "audio": "lessons/toeic-a-buoi-10/audio.mp3",
+    "transcript": "lessons/toeic-a-buoi-10/transcript.json"
   }
 ]
